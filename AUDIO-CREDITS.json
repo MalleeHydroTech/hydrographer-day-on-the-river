@@ -1,0 +1,95 @@
+{
+  "status": "Uploader-declared CC0, retained source acquisition record; no independent authorship assurance",
+  "recordings": [
+    {
+      "name": "kookaburra",
+      "title": "kookaburra",
+      "author": "soundofsong",
+      "source": "https://freesound.org/people/soundofsong/sounds/841979/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "9676ceb65e4f2f9e5a972c37088fb3bf48d2c2238e7d7d072705407fe37e7ba6",
+      "bytes": 144122
+    },
+    {
+      "name": "cockatoo",
+      "title": "Cockatoo flyby - 01.wav",
+      "author": "Metalman101",
+      "source": "https://freesound.org/people/Metalman101/sounds/231303/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "5862c464c7fbdf6140da370f943f6563e55bdf0943c0a2631560bcac5b911c5b",
+      "bytes": 328191
+    },
+    {
+      "name": "magpie",
+      "title": "Australian magpie family morning chorus",
+      "author": "dbache",
+      "source": "https://freesound.org/people/dbache/sounds/353060/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "87b80e1a4d265b6c9ec3f323b72cfc529c43245164a507c6bfa4c310c78b6203",
+      "bytes": 955104
+    },
+    {
+      "name": "bush",
+      "title": "Birds and Insects near Dam - Cathedral Ranges",
+      "author": "Sassaby",
+      "source": "https://freesound.org/people/Sassaby/sounds/427877/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "442d8098b98345ed5be6a42867bd3513c052841c10ad4c4ebc9a00fb472be499",
+      "bytes": 3957090
+    },
+    {
+      "name": "galah",
+      "title": "Galah.WAV",
+      "author": "samarobryn",
+      "source": "https://freesound.org/people/samarobryn/sounds/400397/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "bd1f18ce00fc0f0a309ca5f6211cbbfaed093e536ee3eef890780643bbbc7c09",
+      "bytes": 349025
+    },
+    {
+      "name": "lorikeet",
+      "title": "Stand Off.mp3",
+      "author": "contramundum",
+      "source": "https://freesound.org/people/contramundum/sounds/388417/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "66c6be273813cd24c222c7a5538bcfc7f4aaeb87f3423bf570cb009c4d7fc264",
+      "bytes": 1351524
+    },
+    {
+      "name": "frogs",
+      "title": "frogs at frog hollow.wav",
+      "author": "maccavictoria",
+      "source": "https://freesound.org/people/maccavictoria/sounds/212642/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "337c44f32e8fc30368d2503fd5dd28650102c9e988994aaf9f2cf76d4f2ec1e3",
+      "bytes": 243600
+    },
+    {
+      "name": "insects",
+      "title": "Night Crickets Ambience on Rural Property",
+      "author": "OwlStorm",
+      "source": "https://freesound.org/people/OwlStorm/sounds/320145/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "0c9e5a14c7a5ff20de0bbecfa85fb93fe5d53a79917c5370163a391ae171a74e",
+      "bytes": 1900442
+    },
+    {
+      "name": "currawong",
+      "title": "Bird_Currawong001.WAV",
+      "author": "cartoonrob",
+      "source": "https://freesound.org/people/cartoonrob/sounds/588465/",
+      "licence": "CC0-1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "11739983266c92d300f4366b02d89259cb1b0f5812e0179146b137d0c27a4a33",
+      "bytes": 746736
+    }
+  ]
+}

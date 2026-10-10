@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "source": "3d/blender/wildlife_surface_maps.py",
+  "sourceSha256": "a049b94bd91bb6ecf1615a45059c10dd60f9c9316caa0d8c14295ea8a4d9f90a",
+  "encoderSource": "3d/blender/browser_surface_maps.py",
+  "encoderSourceSha256": "1c201e9215b33537f2deefee960217b189bb014bf05ca38b52c25243f0b88dcb",
+  "provenance": "Original deterministic authored fur, feather and scale textures, not animal scans.",
+  "mapResolution": 1024,
+  "metricTileSizeMetres": {
+    "fur": 0.16,
+    "feather": 0.1,
+    "scales": 0.075
+  },
+  "textureRecords": [
+    {
+      "family": "fur",
+      "kind": "albedo",
+      "file": "web/public/textures/wildlife-surfaces/fur-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 305233,
+      "sha256": "72922b83496a255424f83209406bf877960723568ee13fe6bd5160ac164de3d7"
+    },
+    {
+      "family": "fur",
+      "kind": "normal",
+      "file": "web/public/textures/wildlife-surfaces/fur-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2005659,
+      "sha256": "2cb369a3f1d6ce0bcb94501275ff1d8143c6c8fcb0e0aa76031e8a7db7dccc01"
+    },
+    {
+      "family": "fur",
+      "kind": "orm",
+      "file": "web/public/textures/wildlife-surfaces/fur-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31634,
+      "sha256": "578c6a9b0be9f4e1ed7d5db8bae30d1bae2cf818780dc45bf4f47940c76a0d40"
+    },
+    {
+      "family": "feather",
+      "kind": "albedo",
+      "file": "web/public/textures/wildlife-surfaces/feather-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 166324,
+      "sha256": "679eaa84e3c82ba17a9a08c304788ee5670e7887776e7220a6dab8ca772e1f5d"
+    },
+    {
+      "family": "feather",
+      "kind": "normal",
+      "file": "web/public/textures/wildlife-surfaces/feather-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 315141,
+      "sha256": "32b0f667f3abf72e5360143e10560a942c45c39398fdf2d91b023e65fa78b026"
+    },
+    {
+      "family": "feather",
+      "kind": "orm",
+      "file": "web/public/textures/wildlife-surfaces/feather-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 38456,
+      "sha256": "2b3f78de99b78b046ac8b14b73cae8d0a33bc222dfc2904e432ec4e7b0516bd7"
+    },
+    {
+      "family": "scales",
+      "kind": "albedo",
+      "file": "web/public/textures/wildlife-surfaces/scales-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 70162,
+      "sha256": "8a25434fb340f9dcc3bb5c41955f5a0bc38a56c73dfe88b338be08cc90db4896"
+    },
+    {
+      "family": "scales",
+      "kind": "normal",
+      "file": "web/public/textures/wildlife-surfaces/scales-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 189150,
+      "sha256": "5d09a50463b366b0f5a4495b3f416f674aa79796aaeb0f8f21fab61dbbe81a46"
+    },
+    {
+      "family": "scales",
+      "kind": "orm",
+      "file": "web/public/textures/wildlife-surfaces/scales-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 35768,
+      "sha256": "6cec1b87d0753315929b9ad9325458915b50e978b30dc6569ccad6cad5bed5e6"
+    }
+  ]
+}

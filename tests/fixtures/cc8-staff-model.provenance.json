@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Self-contained test reference for the Hydrographer survey scope. No runtime import or change to CC8 authoring source.",
+  "sourcePath": "Survey Staff Simulator/app/staff-model.ts",
+  "sha256": "d758a9d70639bf093e39bbaa164c67a210033898de679f3512483430f94a76ad",
+  "retainedPath": "tests/fixtures/cc8-staff-model.ts",
+  "accessDate": "2026-09-30",
+  "method": "Byte-identical copy. The fixture retains the complete existing staff model to preserve geometry and calibration provenance."
+}

@@ -1,0 +1,71 @@
+/* A single field sheet. Entry state and measurement units stay beside the value. */
+.notebook-dialog.notebook-dialog{width:min(1080px,calc(100vw - 48px));background:#f7f7ef}
+.notebook-dialog .book-page{--muted:#58685f;--rule:#ccd4c8;background:#f7f7ef;caret-color:#245949}
+.notebook-dialog .book-page::selection,.notebook-dialog .book-page ::selection{background:#d2e2d5;color:#183d30}
+.notebook-dialog .book-page>.visit-sheet>.sheet-section{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:0 24px;padding:23px 0}
+.notebook-dialog .book-page>.visit-sheet>.sheet-section:first-child{padding-top:0}
+.notebook-dialog .book-page>.visit-sheet>.sheet-section>header{padding:4px 0 0;align-items:start;grid-column:1;grid-row:1 / span 20}
+.notebook-dialog .book-page>.visit-sheet>.sheet-section>header h3{font-size:.91rem;font-weight:600;line-height:1.5;margin:0}
+.notebook-dialog .book-page .reading-pair,.notebook-dialog .book-page .add-reading{grid-column:2}
+.notebook-dialog .book-page .sheet-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.notebook-dialog .book-page .sheet-cell{padding:0;margin:0;min-width:0}
+.notebook-dialog .book-page .sheet-cell label,.notebook-dialog .book-page .instrument-entry>label{display:block;margin:0 0 8px;font-size:.81rem;font-weight:550;color:#334b3e}
+.notebook-dialog .book-page .input-wrap{display:block;position:relative;flex:1;min-width:0}
+.notebook-dialog .book-page .input-wrap input{display:block;width:100%;min-width:0;min-height:46px;padding:10px 3.5rem 10px 12px;font-size:17px;line-height:1.35;letter-spacing:.01em;font-variant-numeric:tabular-nums;border:1px solid #afc0b0;border-radius:4px;background:#fdfef9;color:#193d30;transition:border-color .15s,background-color .15s,box-shadow .15s}
+.notebook-dialog .book-page .input-wrap input::placeholder{color:#68796c;opacity:1}
+.notebook-dialog .book-page .input-wrap input:disabled{background:#edf0e7;color:#536458;border-color:#d0d8c9;opacity:1}
+.notebook-dialog .book-page .input-wrap input:disabled::placeholder{color:transparent}
+.notebook-dialog .book-page .input-wrap input:focus-visible{outline:2px solid #285f4c;outline-offset:2px;background:#fff}
+.notebook-dialog .book-page .input-wrap input[aria-invalid="true"]{border-color:#9a452e}
+.notebook-dialog .book-page .input-wrap>span{position:absolute;inset:auto 12px auto auto;top:50%;transform:translateY(-50%);font-size:.79rem;color:#526951;pointer-events:none}
+.notebook-dialog .book-page .sheet-value-row{display:flex;align-items:center;gap:8px}
+.notebook-dialog .book-page .sheet-value-row button,.notebook-dialog .book-page .spot-entry-foot button{min-height:46px;padding:9px 14px;border-radius:4px;font-size:.8rem;line-height:1.3;transition:background-color .15s,color .15s,transform .12s}
+.notebook-dialog .book-page button:active:not(:disabled){transform:translateY(1px)}
+.notebook-dialog .book-page .entry-meta{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-top:8px;min-height:1.3em}
+.notebook-dialog .book-page .entry-state{display:block;color:#566b5a;font-size:.72rem;line-height:1.4;min-height:1em}
+.notebook-dialog .book-page .instrument-entry>.entry-state{margin-top:8px}
+.notebook-dialog .book-page [data-entry-state="draft"] .entry-state{color:#745127}
+.notebook-dialog .book-page .entry-error{display:block;color:#903d28;font-size:.78rem;line-height:1.4;margin-top:8px}
+.notebook-dialog .book-page .rated-flow-inline{color:#566b5a;font-size:.7rem;white-space:nowrap}
+.notebook-dialog .book-page .rated-flow-inline output{font-variant-numeric:tabular-nums;font-weight:600;color:#304e3c}
+.notebook-dialog .book-page .add-reading{padding:16px 0 0}
+.notebook-dialog .book-page .add-reading button{min-height:40px;background:none;border:0;padding:4px 0;color:#2c634e;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8fae98}
+.notebook-dialog .book-page .reading-pair+.reading-pair{padding-top:18px;margin-top:18px}
+.notebook-dialog .book-page .book-section{margin:0;border-top:1px solid #ccd4c8}
+.notebook-dialog .book-page .book-section>summary{padding:19px 0;min-height:58px;font-size:.9rem;font-weight:600;line-height:1.5;color:#2d4839}
+.notebook-dialog .book-page .book-section>summary:hover{color:#175b40}
+.notebook-dialog .book-page .book-section>summary:focus-visible{outline:2px solid #285f4c;outline-offset:3px;border-radius:2px}
+.notebook-dialog .book-page .book-section>summary>span{margin-left:8px}
+.notebook-dialog .book-page .book-section>summary>small{float:right;margin-top:2px;font-size:.73rem;font-weight:450;color:#596d5c}
+.notebook-dialog .book-page .book-section-body{padding:0 0 25px}
+.notebook-dialog .book-page .book-entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.notebook-dialog .book-page .book-entry-grid form{margin:0;min-width:0}
+.notebook-dialog .book-page .spot-sheet-grid{gap:32px}
+.notebook-dialog .book-page .spot-check-form{padding:0;background:transparent;border:0;border-radius:0;margin:0}
+.notebook-dialog .book-page .spot-check-form h4{font-size:.82rem;font-weight:600;margin:0 0 16px;color:#445e4e}
+.notebook-dialog .book-page .spot-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 16px}
+.notebook-dialog .book-page .spot-fields label{min-width:0;font-size:.75rem;line-height:1.4;color:#334b3e}
+.notebook-dialog .book-page .spot-fields .input-wrap{margin-top:8px}
+.notebook-dialog .book-page .spot-fields input{padding-right:4.1rem;font-size:16px}
+.notebook-dialog .book-page .spot-fields input::-webkit-inner-spin-button{appearance:none}
+.notebook-dialog .book-page .spot-entry-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.notebook-dialog .book-page .manual-observations{padding:0;margin:22px 0 0;list-style:none;border-top:1px solid #d6ddcf}
+.notebook-dialog .book-page .manual-observations li{display:grid;grid-template-columns:1fr auto;gap:3px 12px;padding:12px 0;border-bottom:1px solid #d6ddcf;font-size:.8rem}
+.notebook-dialog .book-page .manual-observations time{margin-left:9px;color:#607363;font-size:.72rem}
+.notebook-dialog .book-page .manual-observations strong{font-weight:550;font-variant-numeric:tabular-nums}
+.notebook-dialog .book-page .manual-observations small{grid-column:1 / -1;text-align:right;color:#586e5b;font-size:.73rem}
+.notebook-dialog .book-page .site-work-grid{margin-top:0;font-size:.8rem;gap:0 28px}
+.notebook-dialog .book-page .book-section-body>.actions{margin-top:18px;gap:8px}
+.notebook-dialog .book-page .book-section-body>.actions button{flex:0 1 auto;min-height:42px}
+.notebook-dialog .book-page .field-level-book{min-width:780px;font-variant-numeric:tabular-nums}
+.notebook-dialog .book-page .field-level-book thead th{font-size:.71rem;background:#e9eee2;color:#3e5849;white-space:nowrap}
+.notebook-dialog .book-page .field-level-book thead th span{font-weight:450;color:#60725e}
+.notebook-dialog .book-page .field-level-book abbr{text-decoration:none;cursor:help}
+.notebook-dialog .book-page .field-level-book tbody th[scope="row"]{font-size:.78rem;font-weight:500;background:inherit;color:#314c3d;min-width:185px}
+.notebook-dialog .book-page .field-level-book .level-setup-row th{background:#e1e9db;color:#3b5845;font-size:.73rem;font-weight:600;padding:9px 14px;text-align:left;border-top:1px solid #c6d2bd}
+.notebook-dialog .book-page .field-level-book tbody tr:not(.level-setup-row){background:transparent}
+.notebook-dialog .book-page .field-level-book tbody tr:hover:not(.level-setup-row){background:#eaf0e4}
+.notebook-dialog .book-page .field-level-book .level-recorded td.num{color:#1a4833}
+@media(max-width:800px){.notebook-dialog.notebook-dialog{width:calc(100vw - 24px)}.notebook-dialog .book-page>.visit-sheet>.sheet-section{grid-template-columns:5.8rem minmax(0,1fr);gap:0 16px}.notebook-dialog .book-page .sheet-fields,.notebook-dialog .book-page .book-entry-grid{gap:22px}}
+@media(max-width:600px){.notebook-dialog.notebook-dialog{width:100vw}.notebook-dialog .book-page>.visit-sheet>.sheet-section{display:block;padding:20px 0}.notebook-dialog .book-page>.visit-sheet>.sheet-section>header{margin-bottom:16px}.notebook-dialog .book-page .sheet-fields,.notebook-dialog .book-page .book-entry-grid,.notebook-dialog .book-page .spot-sheet-grid{grid-template-columns:1fr;gap:22px}.notebook-dialog .book-page .sheet-cell{padding:0}.notebook-dialog .book-page .book-section>summary>small{float:none;margin-left:12px}.notebook-dialog .book-page .book-section-body{padding-bottom:22px}.notebook-dialog .book-page .spot-check-form+.spot-check-form{padding-top:22px;margin-top:0;border-top:1px solid #ccd4c8}.notebook-dialog .book-page .entry-state{font-size:.76rem}.notebook-dialog .book-page .input-wrap input{font-size:17px;min-height:48px}.notebook-dialog .book-page .sheet-value-row button{min-height:48px}.notebook-dialog .book-page .book-section-body>.actions button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){.notebook-dialog .book-page input,.notebook-dialog .book-page button{transition:none!important}.notebook-dialog .book-page button:active:not(:disabled){transform:none}}

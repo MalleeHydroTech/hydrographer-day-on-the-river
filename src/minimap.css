@@ -1,0 +1,5 @@
+/* North-up orientation only. Hidden while reading or inspecting equipment. */
+.minimap{position:absolute;right:max(22px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));width:178px;height:178px;border:1px solid #dce9c86b;border-radius:12px;overflow:hidden;background:#192723;box-shadow:0 3px 18px #13282066;pointer-events:auto;touch-action:none;z-index:2}
+.minimap canvas{display:block;width:100%;height:100%}
+@media(max-width:800px){.minimap{width:148px;height:148px;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}}
+@media(max-height:500px){.minimap{width:118px;height:118px;right:12px;bottom:12px}}

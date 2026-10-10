@@ -1,0 +1,47 @@
+.survey-scope{width:100%;max-width:680px;margin-inline:auto;color:var(--ink,#243b32)}
+.survey-scope header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
+.survey-scope-kind{font-size:.85rem;color:var(--muted,#64746a)}
+.survey-scope-optics{width:min(100%,480px);margin-inline:auto;border-radius:50%;outline-offset:4px}
+.survey-scope-svg{display:block;width:100%;height:auto;max-height:52vh}
+.survey-scope-controls{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:8px 0 12px}
+.survey-scope-controls label{display:flex;align-items:center;gap:10px;font-size:.875rem}
+.survey-scope-controls input{width:100%;min-width:0;min-height:36px;accent-color:#365f49;cursor:pointer}
+.survey-scope-record label{display:block;font-size:.875rem;margin-bottom:6px}
+.survey-scope-record>div{display:flex;gap:8px}
+.survey-scope-record input{min-width:0;flex:1;border:1px solid #b6c3b7;border-radius:6px;padding:10px 12px;font:inherit;background:#fff;color:#20362d}
+.survey-scope-record input[aria-invalid=true]{border-color:#a34232}
+.survey-scope-record button{border:1px solid #355b45;border-radius:6px;background:#355b45;color:#fff;padding:10px 14px;font:inherit;cursor:pointer}
+.survey-scope-record p{min-height:1.2em;margin:6px 0 0;font-size:.85rem;color:#7e382d}
+.survey-scope :focus-visible{outline:2px solid #426d54;outline-offset:3px}
+.survey-scope-with-plumb .survey-scope-optics{touch-action:none}
+.survey-staff-plumb{display:grid;grid-template-columns:64px 1fr;gap:8px 16px;margin-bottom:10px;align-items:center}
+.survey-staff-bubble{width:64px;height:64px;grid-row:span 2}
+.survey-staff-axes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.survey-staff-axes label{font-size:.875rem;min-width:0}
+.survey-staff-axes output{float:right;color:#526858}
+.survey-staff-axes label>div{display:flex;gap:4px;align-items:center}
+.survey-staff-axes input{width:100%;min-width:0;min-height:44px;accent-color:#365f49}
+.survey-staff-axes button{min-width:44px;min-height:44px;padding:4px}
+.survey-staff-check{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.875rem}
+.survey-staff-check button{min-height:44px}
+.survey-scope-record button:disabled{opacity:.55;cursor:default}
+.survey-scope-distance[hidden]{display:none}
+.survey-scope-distance .survey-stadia-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;align-items:end;gap:8px}
+.survey-stadia-fields label{min-width:0;margin:0}
+.survey-stadia-fields input{display:block;width:100%;box-sizing:border-box;margin-top:6px}
+@media(min-width:720px){
+  .survey-scope-with-plumb{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:8px 16px;max-width:none}
+  .survey-scope-with-plumb header{grid-column:1 / -1;margin-bottom:0}
+  .survey-scope-with-plumb .survey-scope-optics{grid-column:1;grid-row:2 / span 2;align-self:center}
+  .survey-scope-with-plumb .survey-scope-svg{max-height:48vh}
+  .survey-scope-with-plumb .survey-scope-controls{grid-column:2;grid-row:2;grid-template-columns:1fr;gap:4px;margin:0;align-self:end}
+  .survey-scope-with-plumb .survey-staff-plumb{grid-column:2;grid-row:3;grid-template-columns:1fr;gap:6px;margin:0;align-self:start}
+  .survey-scope-with-plumb .survey-staff-bubble{grid-row:auto;justify-self:center}
+  .survey-scope-with-plumb .survey-staff-axes{grid-template-columns:1fr;gap:6px}
+  .survey-scope-with-plumb .survey-staff-check{flex-wrap:wrap;justify-content:center;gap:4px}
+  .survey-scope-with-plumb .survey-scope-record{grid-column:1 / -1;grid-row:4}
+  .survey-scope-with-plumb .survey-scope-distance{grid-row:5}
+}
+@media(max-width:520px){.survey-staff-plumb{grid-template-columns:48px 1fr;gap:8px}.survey-staff-bubble{width:48px;height:48px}.survey-staff-axes{grid-template-columns:1fr;gap:4px}}
+@media(max-width:520px){.survey-scope-controls{gap:12px}.survey-scope-controls label{display:block}.survey-scope-record>div{flex-wrap:wrap}.survey-scope-record input{width:100%;flex-basis:55%}}
+@media(max-width:520px){.survey-scope-distance .survey-stadia-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.survey-stadia-fields button{grid-column:1 / -1}}

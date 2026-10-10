@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 2,
+  "status": "Original local detail-pass candidate; browser and owner acceptance separate",
+  "provenance": "Original Blender geometry, procedural material maps and separately recorded Image Gen bark albedo; no third-party models",
+  "source": "3d/blender/build_browser_assets.py",
+  "detailSource": "3d/blender/browser_asset_detail.py",
+  "sourceSha256": "63f1def0d95974f01c86e25ba2e6017256e10d99b9176697d6a350b134519fb0",
+  "detailSourceSha256": "f499819c972f2d07f87ddc37d5fdf9c020e25eac9063b10ae5296261fcb42067",
+  "surfaceSourceSha256": "5c52ee365c3b40e7f9ddd005452a75083ee7e0ac77d2680dff47c43fbd378457",
+  "livingSourceSha256": "383556e046d774d3410234cc95bc37f6f3de8d0226afb33f679fb8c3d014c551",
+  "refinementSources": {
+    "browser_human_refinement.py": "41091f251c22c61d5652073eda9cd897c3ad579acfb247321f8bf89585257fef",
+    "browser_tree_refinement.py": "ec079243517d93f3f6b45838b39a990e23cb45e85826e0a2e1a0cc5968436e4d",
+    "browser_survey_refinement.py": "04f5e8de16724018392927a7d368390c3f6965e28ec6f7f72e98ef75b1ad1b1e"
+  },
+  "seed": 425010,
+  "blenderVersion": "5.2.1 LTS",
+  "units": "metres",
+  "authoringAxes": {
+    "up": "+Z",
+    "forward": "-Y"
+  },
+  "gltfAxes": {
+    "up": "+Y",
+    "forward": "+Z"
+  },
+  "roots": [
+    "adcp_boat",
+    "adv_tripod",
+    "benchmark_marker",
+    "cockatoo",
+    "eucalypt_0",
+    "eucalypt_1",
+    "eucalypt_2",
+    "field_ute",
+    "hydrographer",
+    "instrument_case",
+    "kangaroo",
+    "murray_cod",
+    "reference_bolt",
+    "station_cabinet"
+  ],
+  "objectCount": 64,
+  "meshCount": 32,
+  "materialCount": 13,
+  "primitiveCount": 82,
+  "triangles": 81677,
+  "exportBytes": 11154200,
+  "exportSha256": "6141becc634994511f2fc3463d2e3d94050389b068949a1d2e709c41bf8f2fdd",
+  "assets": [
+    {
+      "root": "eucalypt_0",
+      "meshCount": 1,
+      "triangles": 8180,
+      "dimensionsMetres": {
+        "width": 5.8117,
+        "height": 6.6653,
+        "length": 5.6944
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -2.5624,
+          -0.41972,
+          -2.549
+        ],
+        "max": [
+          3.24932,
+          6.24556,
+          3.14544
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 8180
+    },
+    {
+      "root": "eucalypt_1",
+      "meshCount": 1,
+      "triangles": 8180,
+      "dimensionsMetres": {
+        "width": 5.6402,
+        "height": 7.2825,
+        "length": 6.0841
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -2.51924,
+          -0.41971,
+          -3.28324
+        ],
+        "max": [
+          3.12093,
+          6.86278,
+          2.80089
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 8180
+    },
+    {
+      "root": "eucalypt_2",
+      "meshCount": 1,
+      "triangles": 8180,
+      "dimensionsMetres": {
+        "width": 5.7931,
+        "height": 7.8318,
+        "length": 5.9885
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -2.99873,
+          -0.41952,
+          -3.2859
+        ],
+        "max": [
+          2.79441,
+          7.41231,
+          2.70263
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 8180
+    },
+    {
+      "root": "hydrographer",
+      "meshCount": 9,
+      "triangles": 16908,
+      "dimensionsMetres": {
+        "width": 0.552,
+        "height": 1.838,
+        "length": 0.433
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.27532,
+          0.007,
+          -0.22321
+        ],
+        "max": [
+          0.27668,
+          1.845,
+          0.20982
+        ]
+      },
+      "pivots": [
+        "arm_L",
+        "elbow_L",
+        "arm_R",
+        "elbow_R",
+        "leg_L",
+        "knee_L",
+        "leg_R",
+        "knee_R"
+      ],
+      "exportedTriangles": 16908
+    },
+    {
+      "root": "field_ute",
+      "meshCount": 1,
+      "triangles": 17296,
+      "dimensionsMetres": {
+        "width": 2.299,
+        "height": 2.4505,
+        "length": 4.871
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -1.1495,
+          0.0695,
+          -2.43
+        ],
+        "max": [
+          1.1495,
+          2.52,
+          2.441
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 17296
+    },
+    {
+      "root": "station_cabinet",
+      "meshCount": 3,
+      "triangles": 5796,
+      "dimensionsMetres": {
+        "width": 1.49,
+        "height": 3.1,
+        "length": 1.1799
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.745,
+          0.0,
+          -0.58195
+        ],
+        "max": [
+          0.745,
+          3.1,
+          0.598
+        ]
+      },
+      "pivots": [
+        "cabinet_door_hinge",
+        "solar_panel_mount"
+      ],
+      "exportedTriangles": 5796
+    },
+    {
+      "root": "benchmark_marker",
+      "meshCount": 3,
+      "triangles": 6428,
+      "dimensionsMetres": {
+        "width": 0.5295,
+        "height": 0.703,
+        "length": 0.39
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.195,
+          -0.038,
+          -0.195
+        ],
+        "max": [
+          0.3345,
+          0.665,
+          0.195
+        ]
+      },
+      "pivots": [
+        "survey_datum",
+        "survey_lid_hinge"
+      ],
+      "exportedTriangles": 6428
+    },
+    {
+      "root": "kangaroo",
+      "meshCount": 1,
+      "triangles": 916,
+      "dimensionsMetres": {
+        "width": 0.6087,
+        "height": 2.06,
+        "length": 1.772
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.30434,
+          0.01,
+          -1.16195
+        ],
+        "max": [
+          0.30434,
+          2.07,
+          0.61
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 916
+    },
+    {
+      "root": "cockatoo",
+      "meshCount": 3,
+      "triangles": 456,
+      "dimensionsMetres": {
+        "width": 1.3277,
+        "height": 0.503,
+        "length": 0.8293
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.66385,
+          -0.15,
+          -0.48
+        ],
+        "max": [
+          0.66385,
+          0.35297,
+          0.34926
+        ]
+      },
+      "pivots": [
+        "wing_L",
+        "wing_R"
+      ],
+      "exportedTriangles": 456
+    },
+    {
+      "root": "murray_cod",
+      "meshCount": 4,
+      "triangles": 3888,
+      "dimensionsMetres": {
+        "width": 0.5215,
+        "height": 0.458,
+        "length": 1.023
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.26071,
+          -0.222,
+          -0.539
+        ],
+        "max": [
+          0.26076,
+          0.236,
+          0.484
+        ]
+      },
+      "pivots": [
+        "cod_pectoral_L",
+        "cod_pectoral_R",
+        "cod_tail"
+      ],
+      "exportedTriangles": 3888
+    },
+    {
+      "root": "instrument_case",
+      "meshCount": 1,
+      "triangles": 1188,
+      "dimensionsMetres": {
+        "width": 0.665,
+        "height": 0.4497,
+        "length": 0.5394
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.3325,
+          0.015,
+          -0.23631
+        ],
+        "max": [
+          0.3325,
+          0.46474,
+          0.30304
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 1188
+    },
+    {
+      "root": "adcp_boat",
+      "meshCount": 1,
+      "triangles": 1988,
+      "dimensionsMetres": {
+        "width": 0.8339,
+        "height": 1.002,
+        "length": 1.473
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.41696,
+          -0.178,
+          -0.635
+        ],
+        "max": [
+          0.41696,
+          0.824,
+          0.838
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 1988
+    },
+    {
+      "root": "adv_tripod",
+      "meshCount": 2,
+      "triangles": 1612,
+      "dimensionsMetres": {
+        "width": 0.168,
+        "height": 1.714,
+        "length": 0.3967
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.084,
+          0.0,
+          -0.059
+        ],
+        "max": [
+          0.084,
+          1.71396,
+          0.33771
+        ]
+      },
+      "pivots": [
+        "Probe assembly"
+      ],
+      "exportedTriangles": 1612
+    },
+    {
+      "root": "reference_bolt",
+      "meshCount": 1,
+      "triangles": 661,
+      "dimensionsMetres": {
+        "width": 0.1595,
+        "height": 0.052,
+        "length": 0.06
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.0155,
+          -0.052,
+          -0.0445
+        ],
+        "max": [
+          0.144,
+          0.0,
+          0.0155
+        ]
+      },
+      "pivots": [],
+      "exportedTriangles": 661
+    }
+  ],
+  "textureManifest": "3d/web/public/textures/model-surfaces/model-surface-manifest.json",
+  "embeddedImageCount": 33,
+  "runtimeNotes": {
+    "hydrographer": "Original leg_L/R and arm_L/R pivots retained. knee_L/R and elbow_L/R are optional local-X secondary pivots.",
+    "station_cabinet": "cabinet_door_hinge can rotate around glTF local Y; door shut by default.",
+    "reference_bolt": "TBM 01 stainless dynabolt and flush identity tag in bedrock. Head top is local Y=0; embedded shank extends 0.052 m below. All tag geometry is below datum.",
+    "adv_tripod": "Only Probe assembly starts with Probe. Existing depth offset moves the complete assembly once.",
+    "benchmark_marker": "BMGS425010 buried survey cover. Actual recessed survey point is local Y=0, surrounding grade +0.090 m. The 125 mm lid uses survey_lid_hinge, open rotation around local X -1.92 radians. The lid is not the datum.",
+    "murray_cod": "Forward +Z. cod_tail origin glTF [0,-0.004,-0.292]; yaw around local Y. cod_pectoral_L/R rotate gently around Y. Upright rounded caudal fin, not a horizontal fluke.",
+    "vegetation": "Three eucalypts remain one instancable mesh each, with bark and foliage material groups."
+  },
+  "limits": [
+    "Fictional representational equipment, not a proprietary product or engineering drawing",
+    "No baked animation or collision meshes",
+    "Calibrated gauge and field-photo assets are separate",
+    "Browser and tablet performance require integration checks"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "Local asset candidate. Fresh import, rendered review and browser acceptance are separate.",
+  "source": "blender/build_murray_cod_realism.py",
+  "sourceSha256": "73651bf900ed03b77a5f9fc6267e00d83404b4500973a4a6945e35ba1fb2916b",
+  "masterTexture": {
+    "path": "art/textures/murray-cod-20261003/murray-cod-skin-imagegen.png",
+    "sha256": "6e476c7e87a1aad03d49ec0a477c48c781601ec4f74909a6fb6fe5e7a6de595d",
+    "bytes": 2926375,
+    "width": 1254,
+    "height": 1254,
+    "provenance": "OpenAI native Image Gen, 2026-10-03; original image retained."
+  },
+  "references": [
+    {
+      "url": "https://fishesofaustralia.net.au/Home/species/4655",
+      "accessed": "2026-10-03",
+      "use": "Anatomical description only. No third-party fish photo or mesh copied."
+    }
+  ],
+  "textureRecords": [
+    {
+      "path": "web/public/textures/murray-cod-20261003/cod-atlas-albedo-1254.jpg",
+      "sha256": "f4b2fabe8782917cb1d20990e3a82587c2bcfa6512360309dd8b3f1ee9da822c",
+      "bytes": 381582,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "web/public/textures/murray-cod-20261003/cod-atlas-normal-1254.png",
+      "sha256": "302bed32b6f4888a17be4ce7c348f73308375d68ad68bd3dc7d2a170f943c853",
+      "bytes": 951027,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "web/public/textures/murray-cod-20261003/cod-atlas-orm-1254.png",
+      "sha256": "f4383501187403f14de9538aea5a0fc688f7c1c47b669129dbdc9b736d86284b",
+      "bytes": 27175,
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "root": "murray_cod",
+  "forward": "+Z",
+  "units": "metres",
+  "gltfBounds": {
+    "min": [
+      -0.23483017086982727,
+      -0.20125332474708557,
+      -0.5360000133514404
+    ],
+    "max": [
+      0.23483017086982727,
+      0.21249167621135712,
+      0.4643549919128418
+    ]
+  },
+  "pivotContract": {
+    "cod_tail": [
+      0,
+      -0.004,
+      -0.292
+    ],
+    "cod_pectoral_L": [
+      -0.136,
+      -0.039,
+      0.21
+    ],
+    "cod_pectoral_R": [
+      0.136,
+      -0.039,
+      0.21
+    ]
+  },
+  "export": {
+    "path": "web/public/models/murray-cod-realism.glb",
+    "bytes": 1531660,
+    "sha256": "25c21dff0f4aa81550cdcc3aa36e1aecbb9f61bf46b2e2c5d1d021554f60de3e",
+    "triangles": 7242,
+    "meshes": 4,
+    "primitives": 4,
+    "materials": 1,
+    "images": 3
+  },
+  "originalsPreserved": {
+    "river-duty-kit.glb": "b4c2f250038eddb9720f5ac9d5c3fd78d84f16f5d1445f9c18d0056ffce896dd",
+    "native-wildlife.glb": "16ef5e1a7c592db13cf85c168e61dabfd7bdbe6d0f5bc43c6e6dc53edf2b8bac"
+  },
+  "limits": [
+    "Original art model, not a scanned specimen or measured individual.",
+    "Native 1254 px image incorporated into an authored 1254 px UV atlas, not a resolution increase.",
+    "Thin opaque fin membranes avoid transparent sorting; no optical transmission simulation.",
+    "Runtime movement, fog, stage and fish scaling are unchanged by this exporter."
+  ]
+}

@@ -1,0 +1,155 @@
+/* The retained image leads; controls remain on the edge of the viewing surface. */
+dialog.photo-dialog {
+  width: min(1320px, calc(100vw - 48px));
+  height: min(940px, calc(100dvh - 48px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  background: #14241e;
+  color: #f4f7ef;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px #08181180;
+  --photo-muted: #bcc8bd;
+}
+dialog.photo-dialog[open] { display: flex; flex-direction: column; }
+.photo-dialog > .dialog-head {
+  position: relative;
+  flex: none;
+  padding: 18px 22px 14px;
+  background: #14241e;
+  border: 0;
+  color: inherit;
+}
+.photo-dialog > .dialog-head h2 { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.photo-dialog > .dialog-head .close {
+  width: 44px;
+  height: 44px;
+  color: #f4f7ef !important;
+  border-radius: 50%;
+  background: #14241ecc !important;
+}
+.photo-dialog > .dialog-head .close:hover { background: #2c4035 !important; }
+.photo-dialog > .dialog-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.photo-dialog .photo-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #0c1712;
+  touch-action: pan-y pinch-zoom;
+}
+.photo-dialog .photo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  opacity: 1;
+  touch-action: pan-y pinch-zoom;
+}
+.photo-dialog .photo-image:hover { background: transparent; }
+.photo-dialog .photo-image img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; animation: retained-photo-in 150ms ease-out; }
+@keyframes retained-photo-in { from { opacity: .85; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .photo-dialog .photo-image img { animation: none; } }
+.photo-dialog .photo-image:focus-visible { outline-offset: -3px; }
+.photo-dialog .photo-nav {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-top: -24px;
+  padding: 0;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  background: #14241ede;
+  color: #f4f7ef;
+}
+.photo-dialog .photo-nav:hover { background: #344d3f; }
+.photo-dialog .photo-nav:active { background: #44644f; }
+.photo-dialog .photo-nav svg { width: 22px; height: 22px; }
+.photo-dialog .photo-prev { left: max(16px, env(safe-area-inset-left)); }
+.photo-dialog .photo-prev svg { transform: rotate(180deg); }
+.photo-dialog .photo-next { right: max(16px, env(safe-area-inset-right)); }
+.photo-dialog .photo-bar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 22px max(14px, env(safe-area-inset-bottom));
+  background: #14241e;
+}
+.photo-dialog .photo-metadata { min-width: 0; }
+.photo-dialog .photo-metadata strong { display: block; font-size: .84rem; font-weight: 550; font-variant-numeric: tabular-nums; }
+.photo-dialog .photo-metadata strong span { display: none; }
+.photo-dialog .photo-metadata small { display: block; margin-top: 3px; font-size: .73rem; color: var(--photo-muted); }
+.photo-dialog .photo-tools { display: flex; flex: none; align-items: center; gap: 4px; }
+.photo-dialog .photo-tools button,
+.photo-dialog .photo-tools a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: #f4f7ef;
+  font-size: .81rem;
+  font-weight: 550;
+  text-decoration: none;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+}
+.photo-dialog .photo-tools button:hover,
+.photo-dialog .photo-tools a:hover { background: #2c4035; }
+.photo-dialog .photo-tools button[aria-pressed="true"] { background: #2c4035; }
+.photo-dialog a:focus-visible { outline: 3px solid #edba5f; outline-offset: 3px; }
+.photo-dialog ::selection { background: #edba5f; color: #14241e; }
+dialog.photo-dialog.photo-immersive {
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  border-radius: 0;
+}
+.photo-dialog.photo-immersive > .dialog-head {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  justify-content: flex-end;
+  padding-top: max(14px, env(safe-area-inset-top));
+  pointer-events: none;
+  background: transparent;
+}
+.photo-dialog.photo-immersive > .dialog-head > div { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.photo-dialog.photo-immersive > .dialog-head .close { pointer-events: auto; }
+.photo-dialog.photo-immersive .photo-metadata strong span { display: inline; margin-left: 16px; }
+@media (max-width: 650px) {
+  dialog.photo-dialog { width: calc(100vw - 20px); height: calc(100dvh - 20px); }
+  .photo-dialog > .dialog-head { padding: 10px 14px 8px; }
+  .photo-dialog .photo-bar { align-items: flex-start; flex-direction: column; gap: 8px; padding: 12px 14px max(12px, env(safe-area-inset-bottom)); }
+  .photo-dialog .photo-tools { width: 100%; justify-content: space-between; }
+  .photo-dialog .photo-tools button, .photo-dialog .photo-tools a { padding-inline: 10px; }
+  .photo-dialog .photo-nav { width: 44px; height: 44px; margin-top: -22px; }
+  .photo-dialog .photo-prev { left: max(8px, env(safe-area-inset-left)); }
+  .photo-dialog .photo-next { right: max(8px, env(safe-area-inset-right)); }
+}
+@media (max-height: 550px) and (min-width: 651px) {
+  dialog.photo-dialog { height: calc(100dvh - 20px); }
+  .photo-dialog > .dialog-head { padding-block: 4px; }
+  .photo-dialog .photo-bar { padding-block: 5px; }
+}

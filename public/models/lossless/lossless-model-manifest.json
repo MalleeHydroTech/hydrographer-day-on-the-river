@@ -1,0 +1,827 @@
+{
+  "format": "river-duty-lossless-models-v1",
+  "generator": "3d/scripts/prepare-lossless-models.mjs",
+  "generatorSha256": "84e357bf4faf5b44cb1de48ef089ae06ce9c0cf2cb8b00c2e2a3c75010f6bc03",
+  "compression": "gzip, level 9, deterministic header; decompressed bytes exactly equal source GLB",
+  "measurementLimit": "Asset byte counts, not measured browser start time. Existing HTTP content encoding can reduce the incremental network saving.",
+  "startup": {
+    "modelCount": 11,
+    "originalBytes": 37343052,
+    "compressedBytes": 22366434,
+    "savedBytes": 14976618,
+    "reductionPercent": 40.11
+  },
+  "allModels": {
+    "modelCount": 12,
+    "originalBytes": 43721060,
+    "compressedBytes": 26226221
+  },
+  "embeddedImageCopies": 70,
+  "uniqueEmbeddedImages": 61,
+  "exactDuplicateImageBytes": 574136,
+  "duplicateImages": [
+    {
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc",
+      "bytesEach": 15960,
+      "uses": [
+        "river-duty-kit.glb:paint-normal-1024",
+        "river-duty-kit.glb:brushed-normal-1024",
+        "station-cabinet.glb:brushed-normal-1024",
+        "station-cabinet.glb:paint-normal-1024"
+      ]
+    },
+    {
+      "sha256": "7f6d569ff3ac7ad7ca59a7a4b2ee77284a4336d098480011fd49dbdad6116a58",
+      "bytesEach": 33459,
+      "uses": [
+        "river-duty-kit.glb:paint-albedo-1024",
+        "station-cabinet.glb:paint-albedo-1024"
+      ]
+    },
+    {
+      "sha256": "b7c86873dd151d6106cdbd5b088718ea60aac420f29e65079a2162bdd816664b",
+      "bytesEach": 80344,
+      "uses": [
+        "river-duty-kit.glb:metal-normal-1024",
+        "hydrographer-hands-boots-20261005.glb:metal-normal-1024"
+      ]
+    },
+    {
+      "sha256": "ffa65bebe47ed2419b88fe3d03d520194a8c244c391a67cd6479c33bb963db4a",
+      "bytesEach": 152793,
+      "uses": [
+        "river-duty-kit.glb:metal-albedo-1024",
+        "hydrographer-hands-boots-20261005.glb:metal-albedo-1024"
+      ]
+    },
+    {
+      "sha256": "a4d56379dcaf8cde5fb001bc1c0b754eb6e8a46c99e065b3959b6f9cc58772b6",
+      "bytesEach": 152826,
+      "uses": [
+        "river-duty-kit.glb:metal-orm-1024",
+        "hydrographer-hands-boots-20261005.glb:metal-orm-1024"
+      ]
+    },
+    {
+      "sha256": "edd11ede2f7605a7c2c251f8b912b94fff24c8d9977f45f47cc333bc69e7ba1b",
+      "bytesEach": 106270,
+      "uses": [
+        "river-duty-kit.glb:brushed-albedo-1024",
+        "station-cabinet.glb:brushed-albedo-1024"
+      ]
+    },
+    {
+      "sha256": "7617614592a2c8fb502a2bfaa43d4450b63f84171d6c3b6e2c6871742624644c",
+      "bytesEach": 564,
+      "uses": [
+        "station-cabinet.glb:powder-normal-256",
+        "station-cabinet.glb:abs-normal-256"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "source": "models/river-duty-kit.glb",
+      "derived": "models/lossless/river-duty-kit.glb.gz",
+      "startup": true,
+      "originalBytes": 6379532,
+      "originalSha256": "145f680ac706e32c43aa599b35353edd4db8e72f50509061802e8653e04c2de1",
+      "compressedBytes": 4687858,
+      "compressedSha256": "bf3e3f67b5b40e403c55fb7d1e52b52965c5f40fa62924bc64cdacd2e1beb180",
+      "savedBytes": 1691674,
+      "roots": [
+        "adv_tripod",
+        "benchmark_marker",
+        "field_ute",
+        "instrument_case",
+        "murray_cod",
+        "reference_bolt"
+      ],
+      "meshes": 12,
+      "materials": 9,
+      "images": [
+        {
+          "index": 0,
+          "name": "rubber-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 823453,
+          "sha256": "31e11f24242979a330c032cbb1e35bc16bd4541f7e5cc78f961180eba26422b8"
+        },
+        {
+          "index": 1,
+          "name": "rubber-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 108224,
+          "sha256": "9bc4b9c49e159f49a1b901fe53cb5f6f4821d1fb90307e053577755cb451d86d"
+        },
+        {
+          "index": 2,
+          "name": "rubber-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 127223,
+          "sha256": "994a6ce3c51559694f8d830fc9e4ccea0765e5aa9cd0456f09278c94d5b8c705"
+        },
+        {
+          "index": 3,
+          "name": "paint-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 15960,
+          "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+        },
+        {
+          "index": 4,
+          "name": "paint-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 33459,
+          "sha256": "7f6d569ff3ac7ad7ca59a7a4b2ee77284a4336d098480011fd49dbdad6116a58"
+        },
+        {
+          "index": 5,
+          "name": "paint-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 57938,
+          "sha256": "8bb40c882a26a6ab4bc1789077252ffbb1684ca34eead3f7c3640b7504c13325"
+        },
+        {
+          "index": 6,
+          "name": "metal-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 80344,
+          "sha256": "b7c86873dd151d6106cdbd5b088718ea60aac420f29e65079a2162bdd816664b"
+        },
+        {
+          "index": 7,
+          "name": "metal-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 152793,
+          "sha256": "ffa65bebe47ed2419b88fe3d03d520194a8c244c391a67cd6479c33bb963db4a"
+        },
+        {
+          "index": 8,
+          "name": "metal-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 152826,
+          "sha256": "a4d56379dcaf8cde5fb001bc1c0b754eb6e8a46c99e065b3959b6f9cc58772b6"
+        },
+        {
+          "index": 9,
+          "name": "cast-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 903799,
+          "sha256": "720a5aa00af547fd049acf8f21689ed0450820b9450598b32f67823246ee1dd4"
+        },
+        {
+          "index": 10,
+          "name": "cast-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 153507,
+          "sha256": "e2baef553a2cc2d55ed33f8747fca38e71b69390329ee62cfd53f930069a4eeb"
+        },
+        {
+          "index": 11,
+          "name": "cast-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 145298,
+          "sha256": "f6a92a06832f0d4395bf5ae2d7a172fd4069ccaff3fc6039cae769c6c057f049"
+        },
+        {
+          "index": 12,
+          "name": "concrete-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 487923,
+          "sha256": "ebbbdaaa84efd8ac621b8b7e0d26a8d47008ab3345043f2c66a6bf1259a6cab2"
+        },
+        {
+          "index": 13,
+          "name": "concrete-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 228135,
+          "sha256": "f00449c5680d179b14e668d9c13955a7c6914513bbd2f8894ae863e4350fecc5"
+        },
+        {
+          "index": 14,
+          "name": "concrete-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 33305,
+          "sha256": "1b7239a7d5f38c291da0dd5859da6ef3004fdfcd7052f8457a0c350a91c4e4d1"
+        },
+        {
+          "index": 15,
+          "name": "brushed-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 15960,
+          "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+        },
+        {
+          "index": 16,
+          "name": "brushed-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 106270,
+          "sha256": "edd11ede2f7605a7c2c251f8b912b94fff24c8d9977f45f47cc333bc69e7ba1b"
+        },
+        {
+          "index": 17,
+          "name": "brushed-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 208156,
+          "sha256": "de87a6b063e566f1882b8c4e30d82c32598d006ec9bb3a4369070bad953f9882"
+        },
+        {
+          "index": 18,
+          "name": "cod-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 272515,
+          "sha256": "fe1438a04b0f2e27d998b005bc30fadb8040d8180cc937f3234c6ce150a78bc5"
+        },
+        {
+          "index": 19,
+          "name": "cod-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 99251,
+          "sha256": "1dc8da0d9ad5226df320d85e44141e8f6c0c1d82e3f65bb5ef38eeac84da8251"
+        },
+        {
+          "index": 20,
+          "name": "cod-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 100750,
+          "sha256": "878c2209a8fc9b948ad646c0bff186f8a046ced979471ade76fe9beeed09d292"
+        }
+      ]
+    },
+    {
+      "source": "models/native-wildlife.glb",
+      "derived": "models/lossless/native-wildlife.glb.gz",
+      "startup": true,
+      "originalBytes": 4565808,
+      "originalSha256": "16ef5e1a7c592db13cf85c168e61dabfd7bdbe6d0f5bc43c6e6dc53edf2b8bac",
+      "compressedBytes": 3539880,
+      "compressedSha256": "8b94335112d45fac71be725da897b202941e2d92ca84631d023889b57f429616",
+      "savedBytes": 1025928,
+      "roots": [
+        "kangaroo",
+        "kookaburra",
+        "snake",
+        "yowie"
+      ],
+      "meshes": 52,
+      "materials": 8,
+      "images": [
+        {
+          "index": 0,
+          "name": "fur-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 2005659,
+          "sha256": "2cb369a3f1d6ce0bcb94501275ff1d8143c6c8fcb0e0aa76031e8a7db7dccc01"
+        },
+        {
+          "index": 1,
+          "name": "fur-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 305233,
+          "sha256": "72922b83496a255424f83209406bf877960723568ee13fe6bd5160ac164de3d7"
+        },
+        {
+          "index": 2,
+          "name": "fur-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 31634,
+          "sha256": "578c6a9b0be9f4e1ed7d5db8bae30d1bae2cf818780dc45bf4f47940c76a0d40"
+        },
+        {
+          "index": 3,
+          "name": "feather-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 315141,
+          "sha256": "32b0f667f3abf72e5360143e10560a942c45c39398fdf2d91b023e65fa78b026"
+        },
+        {
+          "index": 4,
+          "name": "feather-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 166324,
+          "sha256": "679eaa84e3c82ba17a9a08c304788ee5670e7887776e7220a6dab8ca772e1f5d"
+        },
+        {
+          "index": 5,
+          "name": "feather-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 38456,
+          "sha256": "2b3f78de99b78b046ac8b14b73cae8d0a33bc222dfc2904e432ec4e7b0516bd7"
+        },
+        {
+          "index": 6,
+          "name": "scales-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 189150,
+          "sha256": "5d09a50463b366b0f5a4495b3f416f674aa79796aaeb0f8f21fab61dbbe81a46"
+        },
+        {
+          "index": 7,
+          "name": "scales-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 70162,
+          "sha256": "8a25434fb340f9dcc3bb5c41955f5a0bc38a56c73dfe88b338be08cc90db4896"
+        },
+        {
+          "index": 8,
+          "name": "scales-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 35768,
+          "sha256": "6cec1b87d0753315929b9ad9325458915b50e978b30dc6569ccad6cad5bed5e6"
+        }
+      ]
+    },
+    {
+      "source": "models/river-understorey.glb",
+      "derived": "models/lossless/river-understorey.glb.gz",
+      "startup": true,
+      "originalBytes": 462244,
+      "originalSha256": "ae4cfc514bfb589b79f5e5f7e3315ec0eaec7464bc1eee0aea78502fadd1c6fd",
+      "compressedBytes": 338436,
+      "compressedSha256": "a5d6ae79c926cd7c243e2f7bb1323d5396616524b859c59932dcfdc5ab2da899",
+      "savedBytes": 123808,
+      "roots": [
+        "eucalypt_log",
+        "lomandra",
+        "river_rock_a",
+        "river_rock_b",
+        "river_rock_c",
+        "wattle"
+      ],
+      "meshes": 6,
+      "materials": 1,
+      "images": []
+    },
+    {
+      "source": "models/oss-pc1-field-lod.glb",
+      "derived": "models/lossless/oss-pc1-field-lod.glb.gz",
+      "startup": true,
+      "originalBytes": 811740,
+      "originalSha256": "5fb51b8bb71d9f657e4a479bafc33d52185b8b67d5e5d4993c54508b4e0fc62b",
+      "compressedBytes": 471903,
+      "compressedSha256": "49254b32b8557cfb8ed6132bfe019851830e0781b8df70f9c74c7f8cc272adcd",
+      "savedBytes": 339837,
+      "roots": [
+        "Axle nut | bored flange.001",
+        "Body identification | HS.001",
+        "Body identification | OSS-PC1.001",
+        "Body identification | shield outline.001",
+        "Body | one-piece hollow housing.001",
+        "Clamp sleeve | bored cylinder.001",
+        "meter_propeller",
+        "Rear screw | clamp thread.001",
+        "Rear screw | cut diamond knurl.001",
+        "Rear screw | shoulder and spindle.001",
+        "Reed locknut | hexagonal bore.001",
+        "Reed switch | black top insulator.001",
+        "Reed switch | recessed contact.001",
+        "Reed switch | terminal thread.001",
+        "Reed switch | threaded body.001",
+        "Retaining screw | head.001"
+      ],
+      "meshes": 19,
+      "materials": 6,
+      "images": []
+    },
+    {
+      "source": "models/surfbee-adcp.glb",
+      "derived": "models/lossless/surfbee-adcp.glb.gz",
+      "startup": true,
+      "originalBytes": 2425384,
+      "originalSha256": "de48a677f5b876b766a5cb14b76a15f5a165815d88904c188493526f130ad600",
+      "compressedBytes": 1344568,
+      "compressedSha256": "2be2ec4b6ce6db52c18a739e87c2c92e194d22a9f6a98d0c55379460c138b95a",
+      "savedBytes": 1080816,
+      "roots": [
+        "surfbee_adcp"
+      ],
+      "meshes": 21,
+      "materials": 12,
+      "images": [
+        {
+          "index": 0,
+          "name": "pvc-yellow",
+          "mimeType": "image/png",
+          "bytes": 294425,
+          "sha256": "d1ef20954a1d24d278c830d291e48e6ea6e3263ead71652144fcbbcca93ceec8"
+        },
+        {
+          "index": 1,
+          "name": "pvc-roughness",
+          "mimeType": "image/png",
+          "bytes": 277003,
+          "sha256": "1c460013f9766049be12821b8d2ca28242b90a29b48ed2e131ddf5391da611bd"
+        }
+      ]
+    },
+    {
+      "source": "models/hydrographer-hands-boots-20261005.glb",
+      "derived": "models/lossless/hydrographer-hands-boots-20261005.glb.gz",
+      "startup": true,
+      "originalBytes": 6036552,
+      "originalSha256": "3a6f22567b470999fb6076060d3e52a95989d82eaed37827bb947663dad9fce2",
+      "compressedBytes": 4478036,
+      "compressedSha256": "91e3dd906e2e14098064c4d43627f5681773ef89676e216f8a0143887c48f860",
+      "savedBytes": 1558516,
+      "roots": [
+        "hydrographer"
+      ],
+      "meshes": 1,
+      "materials": 9,
+      "images": [
+        {
+          "index": 0,
+          "name": "skin-normal-512",
+          "mimeType": "image/png",
+          "bytes": 269406,
+          "sha256": "2fd75dc06c256500b70be0fd0895d38018011d468a4479b5707b243904603e86"
+        },
+        {
+          "index": 1,
+          "name": "skin-pigment-atlas",
+          "mimeType": "image/jpeg",
+          "bytes": 116705,
+          "sha256": "e938fce6fc0328a49f60f7ce7dfc5e83955b5538d65c2766da6235bb65cc589a"
+        },
+        {
+          "index": 2,
+          "name": "skin-roughness-atlas",
+          "mimeType": "image/png",
+          "bytes": 265796,
+          "sha256": "7c6e435825103e73db5f3c4aa92b153de6d3f44d0c0f7e5038c83b00d7ceb317"
+        },
+        {
+          "index": 3,
+          "name": "cloth-normal-512",
+          "mimeType": "image/png",
+          "bytes": 427727,
+          "sha256": "00e8e8cd993dff00ae80ae7135e745ce8750e82205052214f1dac78d6a47a629"
+        },
+        {
+          "index": 4,
+          "name": "cloth-basecolour-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 79900,
+          "sha256": "adbe74f85e44f5853bd471a8736653d22a45729133b75337b79ad2995df6c980"
+        },
+        {
+          "index": 5,
+          "name": "cloth-orm-512",
+          "mimeType": "image/png",
+          "bytes": 168140,
+          "sha256": "f713d1d8f34e87a0ab25fb4c454cf2048cea0ae059662b6a968ca9545a3ecc17"
+        },
+        {
+          "index": 6,
+          "name": "rubber-normal-512",
+          "mimeType": "image/png",
+          "bytes": 533729,
+          "sha256": "9188b1b93f328e86d480139eced0988b6fbd33979b369ed79ea221be63b7a317"
+        },
+        {
+          "index": 7,
+          "name": "rubber-basecolour-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 142159,
+          "sha256": "708e307f6e27dc8580e6649d1e337e1e7f1e379cbc1d3c8901f397d59a1d33a6"
+        },
+        {
+          "index": 8,
+          "name": "rubber-orm-512",
+          "mimeType": "image/png",
+          "bytes": 179555,
+          "sha256": "f8a82f5b31c351ed33167b06d50c27f6401fc65f7a57f6e0b4a9fa9f0fbe767a"
+        },
+        {
+          "index": 9,
+          "name": "metal-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 80344,
+          "sha256": "b7c86873dd151d6106cdbd5b088718ea60aac420f29e65079a2162bdd816664b"
+        },
+        {
+          "index": 10,
+          "name": "metal-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 152793,
+          "sha256": "ffa65bebe47ed2419b88fe3d03d520194a8c244c391a67cd6479c33bb963db4a"
+        },
+        {
+          "index": 11,
+          "name": "metal-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 152826,
+          "sha256": "a4d56379dcaf8cde5fb001bc1c0b754eb6e8a46c99e065b3959b6f9cc58772b6"
+        },
+        {
+          "index": 12,
+          "name": "hat-normal-512",
+          "mimeType": "image/png",
+          "bytes": 566193,
+          "sha256": "f31bb92e3f1d89dc9d4b403990644c20c1db1104c8654cf52c4f9edd7bba0e13"
+        },
+        {
+          "index": 13,
+          "name": "hat-orm-512",
+          "mimeType": "image/png",
+          "bytes": 247664,
+          "sha256": "bb15334ace7af990df16ad6d2b01b1ff15a219101ed1a553bbc091042084215e"
+        },
+        {
+          "index": 14,
+          "name": "eye-colour-512",
+          "mimeType": "image/jpeg",
+          "bytes": 18001,
+          "sha256": "29fc49cb5b1695cd7dcd4d9d8e98eae6657e95a2f05aa30f807e5d471fce7ecf"
+        }
+      ]
+    },
+    {
+      "source": "models/eucalypt-canopy.glb",
+      "derived": "models/lossless/eucalypt-canopy.glb.gz",
+      "startup": true,
+      "originalBytes": 4661788,
+      "originalSha256": "77da552ac31da2f820ee570ad7f42e01bb9deaf98c7b494df0a80c4cb3fa20da",
+      "compressedBytes": 3084960,
+      "compressedSha256": "7e3b210579bae11b81dda78e4554ed2585e8dd78cd0e548201608d7ca495393e",
+      "savedBytes": 1576828,
+      "roots": [
+        "eucalypt_0",
+        "eucalypt_0_far",
+        "eucalypt_1",
+        "eucalypt_1_far",
+        "eucalypt_2",
+        "eucalypt_2_far"
+      ],
+      "meshes": 12,
+      "materials": 2,
+      "images": [
+        {
+          "index": 0,
+          "name": "bark-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 574778,
+          "sha256": "78704f4931f1e9c358c148668c59043bc75348f7b055f9fe843f85a748797731"
+        },
+        {
+          "index": 1,
+          "name": "redgum-bark-albedo",
+          "mimeType": "image/jpeg",
+          "bytes": 543732,
+          "sha256": "1ec76b79d21a491cfc6b97a49e207a3bf9e08545587e84aa35299d24efdcca2d"
+        },
+        {
+          "index": 2,
+          "name": "bark-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 197312,
+          "sha256": "1ede8d581155cee3adece69ee0f1155a0be41816335f44c0e29b79811f23fe56"
+        },
+        {
+          "index": 3,
+          "name": "canopy-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 84005,
+          "sha256": "8cc6f5804734142e86aaf6caadcb6d1a7cef486444d36689f79d2261cea43afa"
+        },
+        {
+          "index": 4,
+          "name": "canopy-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 83076,
+          "sha256": "ff7a6bc5eaad888d2d16a7dacf1ccd35a8e1535725b1714a5dc33e7bd593beb2"
+        },
+        {
+          "index": 5,
+          "name": "canopy-orm-1024",
+          "mimeType": "image/png",
+          "bytes": 33385,
+          "sha256": "6191df1e99cc7e50c2223dee536342ef7a1cfad3616a161dc1f6327d76286781"
+        }
+      ]
+    },
+    {
+      "source": "models/station-cabinet.glb",
+      "derived": "models/lossless/station-cabinet.glb.gz",
+      "startup": true,
+      "originalBytes": 9104388,
+      "originalSha256": "054e5e7f7ebeb979653d1154bb58c8c90b44e6eff56b9374621f30312cc2f904",
+      "compressedBytes": 2306211,
+      "compressedSha256": "a5ca744ae83e51025d138014f12f23e01413d0cd8c221474a862f1a45cc80a9c",
+      "savedBytes": 6798177,
+      "roots": [
+        "station_cabinet"
+      ],
+      "meshes": 22,
+      "materials": 16,
+      "images": [
+        {
+          "index": 0,
+          "name": "zinc-albedo-512",
+          "mimeType": "image/png",
+          "bytes": 28700,
+          "sha256": "bcc4196cedd85d0c5ded26a3b917e0a06bf1c9b762a8b5b247c5decf60c6964b"
+        },
+        {
+          "index": 1,
+          "name": "zinc-orm-512",
+          "mimeType": "image/png",
+          "bytes": 26825,
+          "sha256": "3d27e2218686e4b96b7b747ffec6497c5365d8db1a1ec1a115349900daa2ac23"
+        },
+        {
+          "index": 2,
+          "name": "powder-normal-256",
+          "mimeType": "image/png",
+          "bytes": 564,
+          "sha256": "7617614592a2c8fb502a2bfaa43d4450b63f84171d6c3b6e2c6871742624644c"
+        },
+        {
+          "index": 3,
+          "name": "paint-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 33459,
+          "sha256": "7f6d569ff3ac7ad7ca59a7a4b2ee77284a4336d098480011fd49dbdad6116a58"
+        },
+        {
+          "index": 4,
+          "name": "powder-orm-256",
+          "mimeType": "image/png",
+          "bytes": 8732,
+          "sha256": "083e3e709eb0e69f3ad07662eafcbf75ca5c1c37d59ae10b4193ba2665b759c5"
+        },
+        {
+          "index": 5,
+          "name": "brushed-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 15960,
+          "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+        },
+        {
+          "index": 6,
+          "name": "brushed-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 106270,
+          "sha256": "edd11ede2f7605a7c2c251f8b912b94fff24c8d9977f45f47cc333bc69e7ba1b"
+        },
+        {
+          "index": 7,
+          "name": "equipment-print-atlas-2048x512",
+          "mimeType": "image/png",
+          "bytes": 189870,
+          "sha256": "b991c1b51736c27feffe48cb8f259c7b69d4d655eb397c9586b621f5a0220f6e"
+        },
+        {
+          "index": 8,
+          "name": "abs-normal-256",
+          "mimeType": "image/png",
+          "bytes": 564,
+          "sha256": "7617614592a2c8fb502a2bfaa43d4450b63f84171d6c3b6e2c6871742624644c"
+        },
+        {
+          "index": 9,
+          "name": "abs-orm-256",
+          "mimeType": "image/png",
+          "bytes": 8740,
+          "sha256": "b89d92d15060ed3dfa1a50780c465554c58713c780a2bf1a6749c1c0b3c0cba0"
+        },
+        {
+          "index": 10,
+          "name": "paint-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 15960,
+          "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+        },
+        {
+          "index": 11,
+          "name": "cloth-normal-1024",
+          "mimeType": "image/png",
+          "bytes": 309427,
+          "sha256": "4a020d269abc6b508323e79769e80efc7b6c01a09a6fdb75dc61b7683b84696e"
+        },
+        {
+          "index": 12,
+          "name": "cloth-albedo-1024",
+          "mimeType": "image/jpeg",
+          "bytes": 115693,
+          "sha256": "6522cd988e94d24bf8d066746fa0e0d12d1d5817b609c0a18067ec1cbc5ed67d"
+        }
+      ]
+    },
+    {
+      "source": "models/wtw-cond3310-field-meter.glb",
+      "derived": "models/lossless/wtw-cond3310-field-meter.glb.gz",
+      "startup": true,
+      "originalBytes": 1141504,
+      "originalSha256": "56d85b342829cdf380c7151d77af0d89106bf81d343b1df8827bee7bebdf3082",
+      "compressedBytes": 516285,
+      "compressedSha256": "cf751a25195eaf3e6ad39fa3e979406398b8ee075bea95dfe90c232f93d910f9",
+      "savedBytes": 625219,
+      "roots": [
+        "field_meter_cond3310"
+      ],
+      "meshes": 74,
+      "materials": 15,
+      "images": [
+        {
+          "index": 0,
+          "name": "Original charcoal moulding grain",
+          "mimeType": "image/png",
+          "bytes": 265871,
+          "sha256": "3876ec43a5b75bd20c4eb6048e954f46d4986bce112670d6eab1c35026e72cdb"
+        }
+      ]
+    },
+    {
+      "source": "models/river-understorey-lod.glb",
+      "derived": "models/lossless/river-understorey-lod.glb.gz",
+      "startup": true,
+      "originalBytes": 222452,
+      "originalSha256": "47f2705982a902af7d1b8c187aee81f1686374868554b378bd09ffd93a7de604",
+      "compressedBytes": 173523,
+      "compressedSha256": "63a2c0130c2a9bd3cb1fb74a9f42feb21e50e516bfc528c32e333b4c0ae3d00f",
+      "savedBytes": 48929,
+      "roots": [
+        "eucalypt_log",
+        "lomandra",
+        "river_rock_a",
+        "river_rock_b",
+        "river_rock_c",
+        "wattle"
+      ],
+      "meshes": 6,
+      "materials": 1,
+      "images": []
+    },
+    {
+      "source": "models/murray-cod-realism.glb",
+      "derived": "models/lossless/murray-cod-realism.glb.gz",
+      "startup": true,
+      "originalBytes": 1531660,
+      "originalSha256": "25c21dff0f4aa81550cdcc3aa36e1aecbb9f61bf46b2e2c5d1d021554f60de3e",
+      "compressedBytes": 1424774,
+      "compressedSha256": "633d9452abec936539739adef470cec166a452ff03e8cbeaf0127be65376ee31",
+      "savedBytes": 106886,
+      "roots": [
+        "murray_cod"
+      ],
+      "meshes": 4,
+      "materials": 1,
+      "images": [
+        {
+          "index": 0,
+          "name": "cod-atlas-normal-1254",
+          "mimeType": "image/png",
+          "bytes": 951027,
+          "sha256": "302bed32b6f4888a17be4ce7c348f73308375d68ad68bd3dc7d2a170f943c853"
+        },
+        {
+          "index": 1,
+          "name": "cod-atlas-albedo-1254",
+          "mimeType": "image/jpeg",
+          "bytes": 381582,
+          "sha256": "f4b2fabe8782917cb1d20990e3a82587c2bcfa6512360309dd8b3f1ee9da822c"
+        },
+        {
+          "index": 2,
+          "name": "cod-atlas-orm-1254",
+          "mimeType": "image/png",
+          "bytes": 27175,
+          "sha256": "f4383501187403f14de9538aea5a0fc688f7c1c47b669129dbdc9b736d86284b"
+        }
+      ]
+    },
+    {
+      "source": "models/oss-pc1-field.glb",
+      "derived": "models/lossless/oss-pc1-field.glb.gz",
+      "startup": false,
+      "originalBytes": 6378008,
+      "originalSha256": "bca11fe6ff9227c3fd76de8e1902c7aae2cf27a385e52af535a56be1253a8831",
+      "compressedBytes": 3859787,
+      "compressedSha256": "806973ab3624d4ee50d09c0a6fa62b5401bddc64f62fa0bb80238cdc6387bace",
+      "savedBytes": 2518221,
+      "roots": [
+        "Axle nut | bored flange.001",
+        "Body identification | HS.001",
+        "Body identification | OSS-PC1.001",
+        "Body identification | shield outline.001",
+        "Body | one-piece hollow housing.001",
+        "Clamp sleeve | bored cylinder.001",
+        "meter_propeller",
+        "Rear screw | clamp thread.001",
+        "Rear screw | cut diamond knurl.001",
+        "Rear screw | shoulder and spindle.001",
+        "Reed locknut | hexagonal bore.001",
+        "Reed switch | black top insulator.001",
+        "Reed switch | recessed contact.001",
+        "Reed switch | terminal thread.001",
+        "Reed switch | threaded body.001",
+        "Retaining screw | head.001"
+      ],
+      "meshes": 19,
+      "materials": 6,
+      "images": []
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "status": "Local original asset candidate; browser integration and owner acceptance remain separate",
+  "provenance": "Original procedural Blender geometry and authored 1024 px fur, feather and scale surface maps; no third-party assets",
+  "source": "3d/blender/build_native_wildlife.py",
+  "sourceSha256": "e2a4cc0665155e54349d261aff18e79bc7e48d2b57c8d91a9b24425107f237b9",
+  "surfaceSourceSha256": "a049b94bd91bb6ecf1615a45059c10dd60f9c9316caa0d8c14295ea8a4d9f90a",
+  "encoderSourceSha256": "1c201e9215b33537f2deefee960217b189bb014bf05ca38b52c25243f0b88dcb",
+  "textureManifest": "3d/web/public/textures/wildlife-surfaces/wildlife-surface-manifest.json",
+  "embeddedImageCount": 9,
+  "seed": 425019,
+  "blenderVersion": "5.2.1 LTS",
+  "units": "metres",
+  "authoringAxes": {
+    "up": "+Z",
+    "forward": "-Y"
+  },
+  "gltfAxes": {
+    "up": "+Y",
+    "forward": "+Z"
+  },
+  "roots": [
+    "kangaroo",
+    "kookaburra",
+    "snake",
+    "yowie"
+  ],
+  "objectCount": 105,
+  "meshCount": 52,
+  "materialCount": 8,
+  "primitiveCount": 62,
+  "triangles": 27500,
+  "exportBytes": 4565808,
+  "exportSha256": "16ef5e1a7c592db13cf85c168e61dabfd7bdbe6d0f5bc43c6e6dc53edf2b8bac",
+  "assets": [
+    {
+      "root": "kookaburra",
+      "meshCount": 5,
+      "triangles": 5448,
+      "dimensionsMetres": {
+        "width": 0.672,
+        "height": 0.2881,
+        "length": 0.462
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.336,
+          0.0009,
+          -0.224
+        ],
+        "max": [
+          0.336,
+          0.289,
+          0.238
+        ]
+      },
+      "pivots": [
+        "kookaburra_head",
+        "kookaburra_tail",
+        "wing_L",
+        "wing_R"
+      ],
+      "exportedTriangles": 5448
+    },
+    {
+      "root": "snake",
+      "meshCount": 23,
+      "triangles": 2544,
+      "dimensionsMetres": {
+        "width": 0.0626,
+        "height": 0.0591,
+        "length": 1.366
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.0313,
+          0.0029,
+          -1.268
+        ],
+        "max": [
+          0.0313,
+          0.062,
+          0.098
+        ]
+      },
+      "pivots": [
+        "snake_head",
+        "snake_segment_00",
+        "snake_segment_01",
+        "snake_segment_02",
+        "snake_segment_03",
+        "snake_segment_04",
+        "snake_segment_05",
+        "snake_segment_06",
+        "snake_segment_07",
+        "snake_segment_08",
+        "snake_segment_09",
+        "snake_segment_10",
+        "snake_segment_11",
+        "snake_segment_12",
+        "snake_segment_13",
+        "snake_segment_14",
+        "snake_segment_15",
+        "snake_segment_16",
+        "snake_segment_17",
+        "snake_segment_18",
+        "snake_segment_19",
+        "snake_segment_20",
+        "snake_segment_21"
+      ],
+      "exportedTriangles": 2544
+    },
+    {
+      "root": "kangaroo",
+      "meshCount": 19,
+      "triangles": 9204,
+      "dimensionsMetres": {
+        "width": 0.638,
+        "height": 1.8037,
+        "length": 1.8106
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.319,
+          0.0,
+          -1.2966
+        ],
+        "max": [
+          0.319,
+          1.8037,
+          0.514
+        ]
+      },
+      "pivots": [
+        "arm_L",
+        "elbow_L",
+        "hand_L",
+        "arm_R",
+        "elbow_R",
+        "hand_R",
+        "hip_L",
+        "knee_L",
+        "ankle_L",
+        "hip_R",
+        "knee_R",
+        "ankle_R",
+        "kangaroo_head",
+        "ear_L",
+        "ear_R",
+        "tail_base",
+        "tail_mid",
+        "tail_tip"
+      ],
+      "exportedTriangles": 9204
+    },
+    {
+      "root": "yowie",
+      "meshCount": 5,
+      "triangles": 10304,
+      "dimensionsMetres": {
+        "width": 1.1,
+        "height": 2.207,
+        "length": 0.548
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.55,
+          0.003,
+          -0.262
+        ],
+        "max": [
+          0.55,
+          2.21,
+          0.286
+        ]
+      },
+      "pivots": [
+        "yowie_arm_L",
+        "yowie_arm_R",
+        "yowie_leg_L",
+        "yowie_leg_R"
+      ],
+      "exportedTriangles": 10304
+    }
+  ],
+  "animationNotes": {
+    "kookaburra": "wing_L and wing_R rotate around Three.js local Z with opposite signs. No baked clips.",
+    "snake": "snake_head plus nested snake_segment_00..21. Apply small differential yaw angles about local Y; use the rest rotations as zero. The neutral body is straight and follows -Z behind the head.",
+    "kangaroo": "Ground root. hip_L/R -> knee_L/R -> ankle_L/R; arm_L/R -> elbow_L/R -> hand_L/R; kangaroo_head -> ear_L/R; tail_base -> tail_mid -> tail_tip. Limbs and tail rotate around local X for a side-view hop.",
+    "yowie": "Fictional bush creature. yowie_arm_L/R and yowie_leg_L/R swing about local X. Forward +Z; root at ground between feet."
+  },
+  "limits": [
+    "Stylised scenery, not species identification or wildlife safety guidance",
+    "Metric model dimensions are design choices, not measurements of a particular animal",
+    "No baked animations, collision meshes or physical-device acceptance"
+  ]
+}

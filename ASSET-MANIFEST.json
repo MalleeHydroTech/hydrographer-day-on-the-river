@@ -1,0 +1,650 @@
+{
+  "scope": "Included asset bytes; see ASSET-LICENCES.md for licence scope and exceptions.",
+  "assets": [
+    {
+      "file": "public/assets/favicon.svg",
+      "bytes": 635,
+      "sha256": "68fdd24c3c6ed6a098ad4b9a7a456c6176ef202d6b1ce165f5f52d05b0d24bdc"
+    },
+    {
+      "file": "public/audio/bush.mp3",
+      "bytes": 3957090,
+      "sha256": "442d8098b98345ed5be6a42867bd3513c052841c10ad4c4ebc9a00fb472be499"
+    },
+    {
+      "file": "public/audio/cockatoo.mp3",
+      "bytes": 328191,
+      "sha256": "5862c464c7fbdf6140da370f943f6563e55bdf0943c0a2631560bcac5b911c5b"
+    },
+    {
+      "file": "public/audio/currawong.mp3",
+      "bytes": 746736,
+      "sha256": "11739983266c92d300f4366b02d89259cb1b0f5812e0179146b137d0c27a4a33"
+    },
+    {
+      "file": "public/audio/frogs.mp3",
+      "bytes": 243600,
+      "sha256": "337c44f32e8fc30368d2503fd5dd28650102c9e988994aaf9f2cf76d4f2ec1e3"
+    },
+    {
+      "file": "public/audio/galah.mp3",
+      "bytes": 349025,
+      "sha256": "bd1f18ce00fc0f0a309ca5f6211cbbfaed093e536ee3eef890780643bbbc7c09"
+    },
+    {
+      "file": "public/audio/insects.mp3",
+      "bytes": 1900442,
+      "sha256": "0c9e5a14c7a5ff20de0bbecfa85fb93fe5d53a79917c5370163a391ae171a74e"
+    },
+    {
+      "file": "public/audio/kookaburra.mp3",
+      "bytes": 144122,
+      "sha256": "9676ceb65e4f2f9e5a972c37088fb3bf48d2c2238e7d7d072705407fe37e7ba6"
+    },
+    {
+      "file": "public/audio/lorikeet.mp3",
+      "bytes": 1351524,
+      "sha256": "66c6be273813cd24c222c7a5538bcfc7f4aaeb87f3423bf570cb009c4d7fc264"
+    },
+    {
+      "file": "public/audio/magpie.mp3",
+      "bytes": 955104,
+      "sha256": "87b80e1a4d265b6c9ec3f323b72cfc529c43245164a507c6bfa4c310c78b6203"
+    },
+    {
+      "file": "public/models/eucalypt-canopy.glb",
+      "bytes": 4661788,
+      "sha256": "77da552ac31da2f820ee570ad7f42e01bb9deaf98c7b494df0a80c4cb3fa20da"
+    },
+    {
+      "file": "public/models/hydrographer-anatomy-20261003.glb",
+      "bytes": 4780512,
+      "sha256": "315437190ff0e5159bf4b8cc3e36fe731e660eff63c10e7bfc324d7dae3d141d"
+    },
+    {
+      "file": "public/models/hydrographer-articulation-20261005.glb",
+      "bytes": 4794716,
+      "sha256": "000e4980dfac502389658f87207ecfd40dffdc55c267547a3c834b14b6705edc"
+    },
+    {
+      "file": "public/models/hydrographer-blink-20261005.glb",
+      "bytes": 4628264,
+      "sha256": "720e7de1951598464c30c2660c87c70a03d94f589b9ce6b69319a0f811c7052c"
+    },
+    {
+      "file": "public/models/hydrographer-collar-20261005.glb",
+      "bytes": 4665836,
+      "sha256": "b586b7bf3d58d8ff8a3a97beac18e5a974d410a418d3f03f430a08adf396ca34"
+    },
+    {
+      "file": "public/models/hydrographer-contour-drape-20261005.glb",
+      "bytes": 6007468,
+      "sha256": "8a2732b268ca99d0fde01ab36dfa1e249fd589468640f38333b40aaef8422a07"
+    },
+    {
+      "file": "public/models/hydrographer-eyes-20261005.glb",
+      "bytes": 6026368,
+      "sha256": "6849f2ee0426b041efcfdcafe582cf3463ebaec4874aa3e50a09d135fb47cf98"
+    },
+    {
+      "file": "public/models/hydrographer-face-20261005.glb",
+      "bytes": 4794248,
+      "sha256": "570bacfb84d451d679d2954239c2a869a275ccbb574c2013bfd35bbeef00f62f"
+    },
+    {
+      "file": "public/models/hydrographer-face-hat-20261005.glb",
+      "bytes": 5900948,
+      "sha256": "59a9abf9b54eecf592346738f29b83cedd6318cd8982d9200b422e5995876f80"
+    },
+    {
+      "file": "public/models/hydrographer-hair-20261005.glb",
+      "bytes": 6026256,
+      "sha256": "1fc499e773e6c90e06c69096a0166dbdbceae12bbdc1d0f0f39e135c1cce2079"
+    },
+    {
+      "file": "public/models/hydrographer-hands-boots-20261005.glb",
+      "bytes": 6036552,
+      "sha256": "3a6f22567b470999fb6076060d3e52a95989d82eaed37827bb947663dad9fce2"
+    },
+    {
+      "file": "public/models/hydrographer-realism-20261003.glb",
+      "bytes": 4795032,
+      "sha256": "792ace66861515140edd9a3825aa20da883d44a0723375a9fffc4b768e928035"
+    },
+    {
+      "file": "public/models/hydrographer-skin-20261005.glb",
+      "bytes": 4534776,
+      "sha256": "b8fcff5b1227bb501c4ea1121e78305c6736a21c8c61129fdf1d6ed3e962ada2"
+    },
+    {
+      "file": "public/models/hydrographer-workwear-20261005.glb",
+      "bytes": 4664312,
+      "sha256": "4ac2f4526ff8ff7cf5e6d44fe1c55ca6e51cebf7b7887adefd5dba7eb0cd4541"
+    },
+    {
+      "file": "public/models/hydrographer.glb",
+      "bytes": 4356180,
+      "sha256": "83c4e748e3ac175cfc8295a6fbd753e92dbccb9fa53c71768b9d4c67838ab3ef"
+    },
+    {
+      "file": "public/models/lossless/eucalypt-canopy.glb.gz",
+      "bytes": 3084960,
+      "sha256": "7e3b210579bae11b81dda78e4554ed2585e8dd78cd0e548201608d7ca495393e"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-anatomy-20261003.glb.gz",
+      "bytes": 3520587,
+      "sha256": "262509517fc4b7020d2ac51e183819bcb219585be7da6054fbf326678cb79b80"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-articulation-20261005.glb.gz",
+      "bytes": 3552036,
+      "sha256": "66fd6064905131fcac66adaad9eaab36375d05e7b78622894b104b710ccc5405"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-collar-20261005.glb.gz",
+      "bytes": 3365245,
+      "sha256": "1441135d509841557ef13143bc8d9d70c31a11a3e01f8da557379d8c680c9106"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-contour-drape-20261005.glb.gz",
+      "bytes": 4464125,
+      "sha256": "9432430a69457596dffa729cbbe0e5207261554fe60f28ad0256d470b080a2e0"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-eyes-20261005.glb.gz",
+      "bytes": 4480134,
+      "sha256": "9572d88a4d1b1d65c89a3f8c45278410f3ec4711f5fb09801a2e098a6912d752"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-face-20261005.glb.gz",
+      "bytes": 3533914,
+      "sha256": "34f589d3e85226f0ee49972473a33f5dbd990da0e92476c0ebeaff7f92e6fdda"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-face-hat-20261005.glb.gz",
+      "bytes": 4445732,
+      "sha256": "1c6810062dc36f5e5130d172fe5cbad55ac9beb94b9cff53e837d338bbb8047e"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-hair-20261005.glb.gz",
+      "bytes": 4478989,
+      "sha256": "d52711c1706dc32f00e2344454457b4c20a31b501b2121d68ade95095fde4b17"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-hands-boots-20261005.glb.gz",
+      "bytes": 4478036,
+      "sha256": "91e3dd906e2e14098064c4d43627f5681773ef89676e216f8a0143887c48f860"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-realism-20261003.glb.gz",
+      "bytes": 3512407,
+      "sha256": "6bb5930f9f01b12214c127afb2d4111c8a9c81b95239ea8fe16ee1b6fa6986e3"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-skin-20261005.glb.gz",
+      "bytes": 3319449,
+      "sha256": "d7755abc9eb2bbe2555fb3ee70ebae57a343876f1fa6dbe35aafad7be4a4f763"
+    },
+    {
+      "file": "public/models/lossless/hydrographer-workwear-20261005.glb.gz",
+      "bytes": 3443752,
+      "sha256": "37d771774aee61a23846754acfb9e4a6d2a6e19110b1f2b655d2dfe95c3d7f76"
+    },
+    {
+      "file": "public/models/lossless/hydrographer.glb.gz",
+      "bytes": 2953878,
+      "sha256": "a1ce3952177d855d28f88fc5be8cae3416820d5a42abe5afdf243fd55d9be021"
+    },
+    {
+      "file": "public/models/lossless/murray-cod-realism.glb.gz",
+      "bytes": 1424774,
+      "sha256": "633d9452abec936539739adef470cec166a452ff03e8cbeaf0127be65376ee31"
+    },
+    {
+      "file": "public/models/lossless/native-wildlife.glb.gz",
+      "bytes": 3539880,
+      "sha256": "8b94335112d45fac71be725da897b202941e2d92ca84631d023889b57f429616"
+    },
+    {
+      "file": "public/models/lossless/oss-pc1-field-lod.glb.gz",
+      "bytes": 471903,
+      "sha256": "49254b32b8557cfb8ed6132bfe019851830e0781b8df70f9c74c7f8cc272adcd"
+    },
+    {
+      "file": "public/models/lossless/oss-pc1-field.glb.gz",
+      "bytes": 3859787,
+      "sha256": "806973ab3624d4ee50d09c0a6fa62b5401bddc64f62fa0bb80238cdc6387bace"
+    },
+    {
+      "file": "public/models/lossless/river-duty-kit.glb.gz",
+      "bytes": 4687858,
+      "sha256": "bf3e3f67b5b40e403c55fb7d1e52b52965c5f40fa62924bc64cdacd2e1beb180"
+    },
+    {
+      "file": "public/models/lossless/river-understorey-lod.glb.gz",
+      "bytes": 173523,
+      "sha256": "63a2c0130c2a9bd3cb1fb74a9f42feb21e50e516bfc528c32e333b4c0ae3d00f"
+    },
+    {
+      "file": "public/models/lossless/river-understorey.glb.gz",
+      "bytes": 338436,
+      "sha256": "a5d6ae79c926cd7c243e2f7bb1323d5396616524b859c59932dcfdc5ab2da899"
+    },
+    {
+      "file": "public/models/lossless/station-cabinet.glb.gz",
+      "bytes": 2306211,
+      "sha256": "a5ca744ae83e51025d138014f12f23e01413d0cd8c221474a862f1a45cc80a9c"
+    },
+    {
+      "file": "public/models/lossless/surfbee-adcp.glb.gz",
+      "bytes": 1344568,
+      "sha256": "2be2ec4b6ce6db52c18a739e87c2c92e194d22a9f6a98d0c55379460c138b95a"
+    },
+    {
+      "file": "public/models/lossless/wtw-cond3310-field-meter.glb.gz",
+      "bytes": 516285,
+      "sha256": "cf751a25195eaf3e6ad39fa3e979406398b8ee075bea95dfe90c232f93d910f9"
+    },
+    {
+      "file": "public/models/murray-cod-realism.glb",
+      "bytes": 1531660,
+      "sha256": "25c21dff0f4aa81550cdcc3aa36e1aecbb9f61bf46b2e2c5d1d021554f60de3e"
+    },
+    {
+      "file": "public/models/native-wildlife.glb",
+      "bytes": 4565808,
+      "sha256": "16ef5e1a7c592db13cf85c168e61dabfd7bdbe6d0f5bc43c6e6dc53edf2b8bac"
+    },
+    {
+      "file": "public/models/oss-pc1-field-lod.glb",
+      "bytes": 811740,
+      "sha256": "5fb51b8bb71d9f657e4a479bafc33d52185b8b67d5e5d4993c54508b4e0fc62b"
+    },
+    {
+      "file": "public/models/oss-pc1-field.glb",
+      "bytes": 6378008,
+      "sha256": "bca11fe6ff9227c3fd76de8e1902c7aae2cf27a385e52af535a56be1253a8831"
+    },
+    {
+      "file": "public/models/river-duty-kit.glb",
+      "bytes": 6379532,
+      "sha256": "145f680ac706e32c43aa599b35353edd4db8e72f50509061802e8653e04c2de1"
+    },
+    {
+      "file": "public/models/river-understorey-lod.glb",
+      "bytes": 222452,
+      "sha256": "47f2705982a902af7d1b8c187aee81f1686374868554b378bd09ffd93a7de604"
+    },
+    {
+      "file": "public/models/river-understorey.glb",
+      "bytes": 462244,
+      "sha256": "ae4cfc514bfb589b79f5e5f7e3315ec0eaec7464bc1eee0aea78502fadd1c6fd"
+    },
+    {
+      "file": "public/models/station-cabinet.glb",
+      "bytes": 9104388,
+      "sha256": "054e5e7f7ebeb979653d1154bb58c8c90b44e6eff56b9374621f30312cc2f904"
+    },
+    {
+      "file": "public/models/surfbee-adcp.glb",
+      "bytes": 2425384,
+      "sha256": "de48a677f5b876b766a5cb14b76a15f5a165815d88904c188493526f130ad600"
+    },
+    {
+      "file": "public/models/wtw-cond3310-field-meter.glb",
+      "bytes": 1141504,
+      "sha256": "56d85b342829cdf380c7151d77af0d89106bf81d343b1df8827bee7bebdf3082"
+    },
+    {
+      "file": "public/photos/benchmark-2.jpg",
+      "bytes": 578465,
+      "sha256": "ae84a586f5c5f8d52d74ac25e7335fa3ee7af73127d9869bb7b9f3986416db88"
+    },
+    {
+      "file": "public/photos/benchmark-cover.jpg",
+      "bytes": 665810,
+      "sha256": "297c76fb529bfaa3e6a8b33e3043d8ecc850449b7268a31083a9b89613fb84ff"
+    },
+    {
+      "file": "public/photos/benchmark.jpg",
+      "bytes": 741333,
+      "sha256": "d563b94baa75f5eeadaa2daa94f40b3f8f518e8884fa996556480b17b72e920a"
+    },
+    {
+      "file": "public/photos/cabinet.jpg",
+      "bytes": 639747,
+      "sha256": "25b8299a47a8aa047c54e47bc0dfb7b542f9bf47b6384bc64e3eccf06c8a6b0f"
+    },
+    {
+      "file": "public/photos/control-after.jpg",
+      "bytes": 692857,
+      "sha256": "f356f96f7251860bcee5221bccaa49c4504a6e63723c444f0b0c8dc9dac7ff90"
+    },
+    {
+      "file": "public/photos/control-before.jpg",
+      "bytes": 677763,
+      "sha256": "625c7480832334506d79c2e1c80a77cb4b0a411f018cd750a89e911416af60ff"
+    },
+    {
+      "file": "public/photos/deep-section.jpg",
+      "bytes": 608427,
+      "sha256": "a3ae59230949d7391ed3a0ab67cd98811cd0564d3ac7794e7c45647aa958dc45"
+    },
+    {
+      "file": "public/photos/gauge-backdrop.jpg",
+      "bytes": 398427,
+      "sha256": "29ffb44a175481ddcc6bc3115b027c36f90a958d4981c6175c915aaa799438d7"
+    },
+    {
+      "file": "public/photos/shallow-section.jpg",
+      "bytes": 689331,
+      "sha256": "1ce78ea009b202ad4a08d82093e25834c069e19d180757358675e83b5ed6cc9e"
+    },
+    {
+      "file": "public/photos/shelter.jpg",
+      "bytes": 861432,
+      "sha256": "668b777668a1f9194ef8e03ace8944c4213e607d64c4d9f33de30c8bac17e726"
+    },
+    {
+      "file": "public/photos/surroundings.jpg",
+      "bytes": 572093,
+      "sha256": "24cbca27076f07ec27ed522af3008722d3e7c7b609616ee27bf36760d378c7b7"
+    },
+    {
+      "file": "public/textures/bank-gravel-albedo.jpg",
+      "bytes": 1182977,
+      "sha256": "1a01e35444d243925feaecd4b48fedccbef51e63171597f23072eb384e62ddaa"
+    },
+    {
+      "file": "public/textures/bedrock-albedo.jpg",
+      "bytes": 834422,
+      "sha256": "940f1825e19514a41e7752a676fc525bb551483c525603a64983e0a33537711d"
+    },
+    {
+      "file": "public/textures/canopy-surfaces/canopy-albedo-1024.jpg",
+      "bytes": 61947,
+      "sha256": "0e075a69c1a47305cc255a63055a147b0a1e8a6798c1f7b736d6379f5a0e96e9"
+    },
+    {
+      "file": "public/textures/canopy-surfaces/canopy-normal-1024.png",
+      "bytes": 18715,
+      "sha256": "fde44e67fb37215e7e23e4b1db2086fdc6fb0ec24612ec2ad424ec4d8bb5d6bc"
+    },
+    {
+      "file": "public/textures/canopy-surfaces/canopy-orm-1024.png",
+      "bytes": 31680,
+      "sha256": "4fed784e7abc6432c6b29022c73e7a86ecefec3237afcf8400b1137d5a148fd8"
+    },
+    {
+      "file": "public/textures/compacted-track-albedo.jpg",
+      "bytes": 1214802,
+      "sha256": "3b39f87a0fcf028a314b41ec3ed6a9bf3af08b6ec4dd64ba7ae028244c7c369c"
+    },
+    {
+      "file": "public/textures/damp-silt-albedo.jpg",
+      "bytes": 1131707,
+      "sha256": "b3fb50c95e58b9b9fdc87f1b942cc8f86ed675908e069fea65c2dbe9f362d61e"
+    },
+    {
+      "file": "public/textures/earth-albedo.jpg",
+      "bytes": 859727,
+      "sha256": "7c76ce6440bd606b206037f64fcd23e9b4a940de62b355c799ce5ba5ccf129fb"
+    },
+    {
+      "file": "public/textures/floodplain-silt-albedo.jpg",
+      "bytes": 1111356,
+      "sha256": "46c86f4485695a8c74e66f011ad891aa491e16391a15870b9efac1864c337bbb"
+    },
+    {
+      "file": "public/textures/gum-litter-albedo.jpg",
+      "bytes": 1109462,
+      "sha256": "bc64800cc45adae122fd3a9645d1be7600aa27f5b10210245d2cb1579eff85de"
+    },
+    {
+      "file": "public/textures/model-surfaces/bark-normal-1024.png",
+      "bytes": 574778,
+      "sha256": "78704f4931f1e9c358c148668c59043bc75348f7b055f9fe843f85a748797731"
+    },
+    {
+      "file": "public/textures/model-surfaces/bark-orm-1024.png",
+      "bytes": 197312,
+      "sha256": "1ede8d581155cee3adece69ee0f1155a0be41816335f44c0e29b79811f23fe56"
+    },
+    {
+      "file": "public/textures/model-surfaces/brushed-albedo-1024.jpg",
+      "bytes": 106270,
+      "sha256": "edd11ede2f7605a7c2c251f8b912b94fff24c8d9977f45f47cc333bc69e7ba1b"
+    },
+    {
+      "file": "public/textures/model-surfaces/brushed-normal-1024.png",
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "file": "public/textures/model-surfaces/brushed-orm-1024.png",
+      "bytes": 208156,
+      "sha256": "de87a6b063e566f1882b8c4e30d82c32598d006ec9bb3a4369070bad953f9882"
+    },
+    {
+      "file": "public/textures/model-surfaces/cast-albedo-1024.jpg",
+      "bytes": 153507,
+      "sha256": "e2baef553a2cc2d55ed33f8747fca38e71b69390329ee62cfd53f930069a4eeb"
+    },
+    {
+      "file": "public/textures/model-surfaces/cast-normal-1024.png",
+      "bytes": 903799,
+      "sha256": "720a5aa00af547fd049acf8f21689ed0450820b9450598b32f67823246ee1dd4"
+    },
+    {
+      "file": "public/textures/model-surfaces/cast-orm-1024.png",
+      "bytes": 145298,
+      "sha256": "f6a92a06832f0d4395bf5ae2d7a172fd4069ccaff3fc6039cae769c6c057f049"
+    },
+    {
+      "file": "public/textures/model-surfaces/cloth-albedo-1024.jpg",
+      "bytes": 115693,
+      "sha256": "6522cd988e94d24bf8d066746fa0e0d12d1d5817b609c0a18067ec1cbc5ed67d"
+    },
+    {
+      "file": "public/textures/model-surfaces/cloth-normal-1024.png",
+      "bytes": 309427,
+      "sha256": "4a020d269abc6b508323e79769e80efc7b6c01a09a6fdb75dc61b7683b84696e"
+    },
+    {
+      "file": "public/textures/model-surfaces/cloth-orm-1024.png",
+      "bytes": 94302,
+      "sha256": "4438ea9e70a1f356684b09f955a1f465a22dd6f98a4721ab55609598952b01f8"
+    },
+    {
+      "file": "public/textures/model-surfaces/cod-albedo-1024.jpg",
+      "bytes": 99251,
+      "sha256": "1dc8da0d9ad5226df320d85e44141e8f6c0c1d82e3f65bb5ef38eeac84da8251"
+    },
+    {
+      "file": "public/textures/model-surfaces/cod-normal-1024.png",
+      "bytes": 272515,
+      "sha256": "fe1438a04b0f2e27d998b005bc30fadb8040d8180cc937f3234c6ce150a78bc5"
+    },
+    {
+      "file": "public/textures/model-surfaces/cod-orm-1024.png",
+      "bytes": 100750,
+      "sha256": "878c2209a8fc9b948ad646c0bff186f8a046ced979471ade76fe9beeed09d292"
+    },
+    {
+      "file": "public/textures/model-surfaces/concrete-albedo-1024.jpg",
+      "bytes": 228135,
+      "sha256": "f00449c5680d179b14e668d9c13955a7c6914513bbd2f8894ae863e4350fecc5"
+    },
+    {
+      "file": "public/textures/model-surfaces/concrete-normal-1024.png",
+      "bytes": 487923,
+      "sha256": "ebbbdaaa84efd8ac621b8b7e0d26a8d47008ab3345043f2c66a6bf1259a6cab2"
+    },
+    {
+      "file": "public/textures/model-surfaces/concrete-orm-1024.png",
+      "bytes": 33305,
+      "sha256": "1b7239a7d5f38c291da0dd5859da6ef3004fdfcd7052f8457a0c350a91c4e4d1"
+    },
+    {
+      "file": "public/textures/model-surfaces/foliage-albedo-1024.jpg",
+      "bytes": 48943,
+      "sha256": "82c7b52301abf6bce710b46d61ecaab3103349f30cd2ac3ea3194ed08b7ee2dd"
+    },
+    {
+      "file": "public/textures/model-surfaces/foliage-normal-1024.png",
+      "bytes": 41774,
+      "sha256": "623d49285db93314c4672223d0d7dab48652c2fa026bc16f4331ea85ddfa6818"
+    },
+    {
+      "file": "public/textures/model-surfaces/foliage-orm-1024.png",
+      "bytes": 34536,
+      "sha256": "65eeed03ed6df8d84220899809c8cfdf937c527cfb69c2e52aea380df3bde1e1"
+    },
+    {
+      "file": "public/textures/model-surfaces/metal-albedo-1024.jpg",
+      "bytes": 152793,
+      "sha256": "ffa65bebe47ed2419b88fe3d03d520194a8c244c391a67cd6479c33bb963db4a"
+    },
+    {
+      "file": "public/textures/model-surfaces/metal-normal-1024.png",
+      "bytes": 80344,
+      "sha256": "b7c86873dd151d6106cdbd5b088718ea60aac420f29e65079a2162bdd816664b"
+    },
+    {
+      "file": "public/textures/model-surfaces/metal-orm-1024.png",
+      "bytes": 152826,
+      "sha256": "a4d56379dcaf8cde5fb001bc1c0b754eb6e8a46c99e065b3959b6f9cc58772b6"
+    },
+    {
+      "file": "public/textures/model-surfaces/paint-albedo-1024.jpg",
+      "bytes": 33459,
+      "sha256": "7f6d569ff3ac7ad7ca59a7a4b2ee77284a4336d098480011fd49dbdad6116a58"
+    },
+    {
+      "file": "public/textures/model-surfaces/paint-normal-1024.png",
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "file": "public/textures/model-surfaces/paint-orm-1024.png",
+      "bytes": 57938,
+      "sha256": "8bb40c882a26a6ab4bc1789077252ffbb1684ca34eead3f7c3640b7504c13325"
+    },
+    {
+      "file": "public/textures/model-surfaces/rubber-albedo-1024.jpg",
+      "bytes": 108224,
+      "sha256": "9bc4b9c49e159f49a1b901fe53cb5f6f4821d1fb90307e053577755cb451d86d"
+    },
+    {
+      "file": "public/textures/model-surfaces/rubber-normal-1024.png",
+      "bytes": 823453,
+      "sha256": "31e11f24242979a330c032cbb1e35bc16bd4541f7e5cc78f961180eba26422b8"
+    },
+    {
+      "file": "public/textures/model-surfaces/rubber-orm-1024.png",
+      "bytes": 127223,
+      "sha256": "994a6ce3c51559694f8d830fc9e4ccea0765e5aa9cd0456f09278c94d5b8c705"
+    },
+    {
+      "file": "public/textures/model-surfaces/skin-albedo-1024.jpg",
+      "bytes": 57479,
+      "sha256": "4ed4079f37395a67877a1e42a8f47ebfe482ad784355b4a848b6ce4065408efa"
+    },
+    {
+      "file": "public/textures/model-surfaces/skin-normal-1024.png",
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "file": "public/textures/model-surfaces/skin-orm-1024.png",
+      "bytes": 90500,
+      "sha256": "cd998abf9c2260263ce0c91fae717b4198343d0909825dc5546c888a04f3c958"
+    },
+    {
+      "file": "public/textures/murray-cod-20261003/cod-atlas-albedo-1254.jpg",
+      "bytes": 381582,
+      "sha256": "f4b2fabe8782917cb1d20990e3a82587c2bcfa6512360309dd8b3f1ee9da822c"
+    },
+    {
+      "file": "public/textures/murray-cod-20261003/cod-atlas-normal-1254.png",
+      "bytes": 951027,
+      "sha256": "302bed32b6f4888a17be4ce7c348f73308375d68ad68bd3dc7d2a170f943c853"
+    },
+    {
+      "file": "public/textures/murray-cod-20261003/cod-atlas-orm-1254.png",
+      "bytes": 27175,
+      "sha256": "f4383501187403f14de9538aea5a0fc688f7c1c47b669129dbdc9b736d86284b"
+    },
+    {
+      "file": "public/textures/redgum-bark-albedo.jpg",
+      "bytes": 543732,
+      "sha256": "1ec76b79d21a491cfc6b97a49e207a3bf9e08545587e84aa35299d24efdcca2d"
+    },
+    {
+      "file": "public/textures/staff-gauge.png",
+      "bytes": 1291389,
+      "sha256": "1f7d20c7633654b6cdb3677b47ec0f288f3c89afea0dcc00e9795749a285e682"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/feather-albedo-1024.jpg",
+      "bytes": 166324,
+      "sha256": "679eaa84e3c82ba17a9a08c304788ee5670e7887776e7220a6dab8ca772e1f5d"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/feather-normal-1024.png",
+      "bytes": 315141,
+      "sha256": "32b0f667f3abf72e5360143e10560a942c45c39398fdf2d91b023e65fa78b026"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/feather-orm-1024.png",
+      "bytes": 38456,
+      "sha256": "2b3f78de99b78b046ac8b14b73cae8d0a33bc222dfc2904e432ec4e7b0516bd7"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/fur-albedo-1024.jpg",
+      "bytes": 305233,
+      "sha256": "72922b83496a255424f83209406bf877960723568ee13fe6bd5160ac164de3d7"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/fur-normal-1024.png",
+      "bytes": 2005659,
+      "sha256": "2cb369a3f1d6ce0bcb94501275ff1d8143c6c8fcb0e0aa76031e8a7db7dccc01"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/fur-orm-1024.png",
+      "bytes": 31634,
+      "sha256": "578c6a9b0be9f4e1ed7d5db8bae30d1bae2cf818780dc45bf4f47940c76a0d40"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/scales-albedo-1024.jpg",
+      "bytes": 70162,
+      "sha256": "8a25434fb340f9dcc3bb5c41955f5a0bc38a56c73dfe88b338be08cc90db4896"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/scales-normal-1024.png",
+      "bytes": 189150,
+      "sha256": "5d09a50463b366b0f5a4495b3f416f674aa79796aaeb0f8f21fab61dbbe81a46"
+    },
+    {
+      "file": "public/textures/wildlife-surfaces/scales-orm-1024.png",
+      "bytes": 35768,
+      "sha256": "6cec1b87d0753315929b9ad9325458915b50e978b30dc6569ccad6cad5bed5e6"
+    },
+    {
+      "file": "tests/assets/eucalypt-canopy-original.glb",
+      "bytes": 4957132,
+      "sha256": "4636402a3f00f955ab504db3aaf3d66e4f6137ae63a8f3916a435d095434087d"
+    },
+    {
+      "file": "tests/assets/hydrographer-drape-20261005.glb",
+      "bytes": 6101456,
+      "sha256": "46542c51cc9d6b68384a1bbc6446faa5e51985e2f49551718b0108c9b8ae8e71"
+    },
+    {
+      "file": "tests/assets/river-duty-kit-full-20260930.glb",
+      "bytes": 11154192,
+      "sha256": "62e1619a7bb5937e825b55fc67f8567dfa27b35e0ec8fe2b8ba643b247536055"
+    }
+  ]
+}

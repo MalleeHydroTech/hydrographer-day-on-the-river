@@ -1,0 +1,36 @@
+{
+  "description": "Original procedural gum leaf albedo, tangent normal and packed occlusion/roughness/metalness",
+  "source": "3d/blender/canopy_surface_maps.py",
+  "seed": 425231,
+  "size": 1024,
+  "sourceSha256": "8c9e75b49f7f44bb2be80ce9654e0c6f916dddd833fc137a00035ff81cbd9089",
+  "maps": [
+    {
+      "family": "canopy",
+      "kind": "albedo",
+      "file": "web/public/textures/canopy-surfaces/canopy-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 61947,
+      "sha256": "0e075a69c1a47305cc255a63055a147b0a1e8a6798c1f7b736d6379f5a0e96e9"
+    },
+    {
+      "family": "canopy",
+      "kind": "normal",
+      "file": "web/public/textures/canopy-surfaces/canopy-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 18715,
+      "sha256": "fde44e67fb37215e7e23e4b1db2086fdc6fb0ec24612ec2ad424ec4d8bb5d6bc"
+    },
+    {
+      "family": "canopy",
+      "kind": "orm",
+      "file": "web/public/textures/canopy-surfaces/canopy-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31680,
+      "sha256": "4fed784e7abc6432c6b29022c73e7a86ecefec3237afcf8400b1137d5a148fd8"
+    }
+  ]
+}

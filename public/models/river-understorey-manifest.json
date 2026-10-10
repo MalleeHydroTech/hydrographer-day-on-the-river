@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "status": "Local original asset candidate; browser integration and owner acceptance remain separate",
+  "provenance": "Original procedural Blender geometry and vertex colours; no third-party assets or textures",
+  "source": "3d/blender/build_river_understorey.py",
+  "sourceSha256": "dc402e0c6e90160b4785a39c1228054d82b6e83cc38dae5d15250693cafd3c21",
+  "seed": 425021,
+  "blenderVersion": "5.2.1 LTS",
+  "units": "metres",
+  "gltfAxes": {
+    "up": "+Y",
+    "forward": "+Z"
+  },
+  "origin": "Each root is at ground centre; the log runs along its local X axis",
+  "roots": [
+    "eucalypt_log",
+    "lomandra",
+    "river_rock_a",
+    "river_rock_b",
+    "river_rock_c",
+    "wattle"
+  ],
+  "meshCount": 6,
+  "materialCount": 1,
+  "primitiveCount": 6,
+  "triangles": 13260,
+  "exportBytes": 462244,
+  "exportSha256": "ae4cfc514bfb589b79f5e5f7e3315ec0eaec7464bc1eee0aea78502fadd1c6fd",
+  "assets": [
+    {
+      "root": "lomandra",
+      "triangles": 3096,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 0.8252,
+        "height": 0.6,
+        "length": 0.8577
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.4297,
+          0.0,
+          -0.4212
+        ],
+        "max": [
+          0.3956,
+          0.6,
+          0.4364
+        ]
+      }
+    },
+    {
+      "root": "wattle",
+      "triangles": 8028,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 1.3493,
+        "height": 1.5,
+        "length": 1.412
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.6325,
+          0.0,
+          -0.7111
+        ],
+        "max": [
+          0.7168,
+          1.5,
+          0.7008
+        ]
+      }
+    },
+    {
+      "root": "river_rock_a",
+      "triangles": 240,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 0.8053,
+        "height": 0.22,
+        "length": 0.5044
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.3908,
+          0.0,
+          -0.2347
+        ],
+        "max": [
+          0.4146,
+          0.22,
+          0.2697
+        ]
+      }
+    },
+    {
+      "root": "river_rock_b",
+      "triangles": 240,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 1.0375,
+        "height": 0.27,
+        "length": 0.6832
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.514,
+          0.0,
+          -0.3369
+        ],
+        "max": [
+          0.5235,
+          0.27,
+          0.3463
+        ]
+      }
+    },
+    {
+      "root": "river_rock_c",
+      "triangles": 240,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 0.4977,
+        "height": 0.16,
+        "length": 0.4247
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -0.2575,
+          0.0,
+          -0.2277
+        ],
+        "max": [
+          0.2402,
+          0.16,
+          0.1969
+        ]
+      }
+    },
+    {
+      "root": "eucalypt_log",
+      "triangles": 1416,
+      "meshCount": 1,
+      "dimensionsMetres": {
+        "width": 2.1652,
+        "height": 0.3928,
+        "length": 0.6611
+      },
+      "gltfBoundsMetres": {
+        "min": [
+          -1.0883,
+          0.0,
+          -0.3182
+        ],
+        "max": [
+          1.0769,
+          0.3928,
+          0.3428
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Original stylised scenery; the plant dimensions are design choices",
+    "No baked wind animation or collision geometry"
+  ]
+}

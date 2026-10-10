@@ -1,0 +1,122 @@
+{
+  "source": "External authoring input: OSS_PC1_topology_head.blend",
+  "source_sha256": "cb4c27bd23750ca7182c009daa7279be754d6ba9f5e1b2cffb76a91ec83b22ab",
+  "output": "web\\public\\models\\oss-pc1-field.glb",
+  "output_sha256": "bca11fe6ff9227c3fd76de8e1902c7aae2cf27a385e52af535a56be1253a8831",
+  "bytes": 6378008,
+  "source_dimensions_metres": [
+    0.18029999732971191,
+    0.04624791815876961,
+    0.049743037670850754
+  ],
+  "three_dimensions_metres": [
+    0.18029999546706676,
+    0.049743037670850754,
+    0.04624791815876961
+  ],
+  "triangles": 267701,
+  "parts": [
+    {
+      "name": "Fan | rounded nose",
+      "triangles": 8704
+    },
+    {
+      "name": "Spindle | stepped 4 mm shaft",
+      "triangles": 20068
+    },
+    {
+      "name": "Propeller retention elastomer",
+      "triangles": 4096
+    },
+    {
+      "name": "Body | one-piece hollow housing",
+      "triangles": 24506
+    },
+    {
+      "name": "Axle nut | bored flange",
+      "triangles": 6624
+    },
+    {
+      "name": "Clamp sleeve | bored cylinder",
+      "triangles": 14060
+    },
+    {
+      "name": "Rear screw | shoulder and spindle",
+      "triangles": 8704
+    },
+    {
+      "name": "Rear screw | clamp thread",
+      "triangles": 1328
+    },
+    {
+      "name": "Rear screw | cut diamond knurl",
+      "triangles": 51162
+    },
+    {
+      "name": "Retaining screw | head",
+      "triangles": 1740
+    },
+    {
+      "name": "Reed switch | threaded body",
+      "triangles": 8192
+    },
+    {
+      "name": "Reed switch | terminal thread",
+      "triangles": 876
+    },
+    {
+      "name": "Reed switch | black top insulator",
+      "triangles": 4096
+    },
+    {
+      "name": "Reed switch | recessed contact",
+      "triangles": 1532
+    },
+    {
+      "name": "Reed locknut | hexagonal bore",
+      "triangles": 1824
+    },
+    {
+      "name": "Body identification | HS",
+      "triangles": 12456
+    },
+    {
+      "name": "Body identification | OSS-PC1",
+      "triangles": 11565
+    },
+    {
+      "name": "Body identification | shield outline",
+      "triangles": 296
+    },
+    {
+      "name": "Fan | integral helical rotor",
+      "triangles": 85872
+    }
+  ],
+  "material_count": 6,
+  "knurl_tessellation_check": {
+    "ratio": 0.075,
+    "sample_count": 27714,
+    "maximum_sampled_surface_error_metres": 0.00002068985668302048
+  },
+  "spindle_check": {
+    "part": "Spindle | stepped 4 mm shaft",
+    "source_bounds_metres": {
+      "min": [
+        -0.010999999940395355,
+        -0.0020000000949949026,
+        -0.0020000000949949026
+      ],
+      "max": [
+        0.0989999994635582,
+        0.0020000000949949026,
+        0.0020000000949949026
+      ]
+    },
+    "rotation_axis": "X",
+    "parent": "meter_propeller",
+    "source_geometry": "Original evaluated assembled shaft, unchanged in the full export"
+  },
+  "policy": "Original evaluated exterior geometry, exposed stepped spindle and two-blade rotor retained. Only the heavily oversampled rear grip is simplified, with sampled surface error checked below 0.04 mm. Shaft rotates with the propeller on its original X axis. Concealed bearings and internal threads omitted. Original PBR colour, roughness and metallic values retained; procedural Blender microfinish omitted. No cameras, lights, animations or external assets.",
+  "limitation": "Photo-guided reconstruction. Retained two-blade root is the owner-approved best estimate, not manufacturing CAD."
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "browser-domain-fork",
+  "source": "River Duty 3D browser domain; intentional fork of the preserved 2D snapshot",
+  "reviewedAt": "2026-10-05",
+  "labelReview": "On 5 October The project owner renamed the displayed shallow reach to Wading section and the displayed deep reach to Gauging section. Internal section identifiers, instrument suitability, stage fixtures and scoring are unchanged.",
+  "scoreReview": "Rules 20261005 retain the 1000-point maximum and 200-point instrument category. Routine exchange contributes 120 points, battery observation 5, raw instrument observation 5, and an independent GCO top observation with the authored 110 mm correction and same-revision raw comparison 10. Latest amendments are assessed separately for each physical revision. The 2 mm raw-head and 0.1 V battery tolerances are scenario assumptions. Earlier run IDs retain the prior 140-point exchange allocation and survey replay semantics. Existing public score rows are unchanged.",
+  "basis": "The project owner's 19 September 2026 process decisions: explicit reading rows, independent survey origins, free-choice visit actions, pre-clear flow evidence and per-element end scoring. The later required-Name revision preserves server-confirmed names of 1 to 40 Unicode code points. On 23 September The project owner removed the separate control access/work-authority checklist: an inspected control may be cleared or reported directly, the old access action is a replay-compatible no-op, and its 10 points move to control inspection (20 points) while the maximum remains 1000. Benchmark descriptions were corrected to 14 m NW of the shelter to match its relocated model, without changing survey elevations or arithmetic. On 24 September the local 3D preview added separate field and acoustic temperature observations plus conductivity at each used section before gauging. A 10-point spot-check item draws its allocation from the optional second-measurement bonus; 1000 remains the maximum. See ../../VISIT_RULES_2026-09-19.md, ../../SCORE_SERVICE.md and ../../SPOT_CHECK_RESEARCH_2026-09-24.md. On 24 September the optional manual water-height observation to the fixed GCO top was added, separate from logger RAW LEVEL. The modelled top is 55 mm above the effective orifice datum. It is unscored and retains the 1000-point maximum. See ../../RAW_HEAD_OBSERVATION_2026-09-24.md. On 30 September the local candidate added a two-setup manually observed CC8 staff survey. Entered readings determine reductions, closure and inferred gauge/water elevations. The authored 1 mm sight and 2 mm closure tolerances are game assumptions. All eight sights, fixed site revision and accurate observations are required for datum credit on new replay rules20260930. Legacy automatic survey actions remain for historical fixtures and are rejected for new server run IDs. The1000-point maximum is unchanged. See ../../IMPLEMENTATION_PROGRESS_2026-09-30.md. On 1 October the local candidate added a supported bed sight and separately entered water depth for current rules 20261001. Both raw components are required and independently checked; compensating errors do not restore survey credit. Historical 20260930 manual runs retain their direct-water meaning. The local score API accepts only the allowed survey sight and depth identifiers and derives the score through replay. The 1000-point maximum and original upstream fingerprints are preserved. See ../../SURVEY_SUPPORTED_WATER_2026-10-01.md. On 5 October the local candidate added unscored manual battery voltage, raw instrument and corrected-head observations. The 1000-point maximum is unchanged. The GCO top offset is now an authored 110 mm assumption requested by The project owner, superseding the earlier 55 mm value; manufacturer confirmation of the effective orifice datum remains pending.",
+  "upstream": {
+    "source": "River Duty current local TypeScript domain modules",
+    "copiedAt": "2026-09-19T04:25:05.946Z",
+    "hashes": {
+      "state.ts": "b2b7c46b06848ebb0a65b5e903c5c71e4ea1c6408ca2d298e436268d21e437a2",
+      "types.ts": "79922aba6313f5d2bece504d3f160848425e6e827d9bf9179bc0eeb6a8060398",
+      "survey.ts": "82ce73bef62585fbfffaeea69834aba988b8fef155a0f56819ff33d492833677",
+      "score.ts": "5b4d41ccc8a6a6a2a2ce31516cb9b3d6b374b9df23b1b5bb0871ceb5a7fd54ed",
+      "world.ts": "3b7718250fc86f6e1c941e2c6cadde2b56113be264fc1e473ffd8733c82bc746",
+      "gaugePlate.ts": "7dbfc3955fb337763c7a8ec5692a244dfd5041c202e14064f6118139e0010820"
+    }
+  },
+  "hashes": {
+    "state.ts": "52774ca0d3c9187f3ab95229f1c5da01375befdeb6cd41bce842518a2087f5b3",
+    "types.ts": "09dba01777b37c7bdd09cbd082a3e924939fe3310ad40f34423353c6c567727f",
+    "survey.ts": "ab09ee404e6af0f15c05a6bdcccc1695581c32abba194273b8647f0f63946c25",
+    "score.ts": "904c6a141e8a94f44f7173793134a14b4d7b18d87accf366316328933a9cf8a3",
+    "spot-check.ts": "67c3e0455398a14a475288794c13ba281c9373e5030b2148a7fa17ff09c92e3f",
+    "world.ts": "eaadb51589461fe1de1f3036a800c160f1937734d6169875016aee68a9259739",
+    "gaugePlate.ts": "7dbfc3955fb337763c7a8ec5692a244dfd5041c202e14064f6118139e0010820"
+  }
+}

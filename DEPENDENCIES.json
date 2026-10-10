@@ -1,0 +1,11 @@
+{
+  "scope": "Direct runtime dependencies. Full resolved versions are in the lockfile; generated bundles require their full bundled dependency notices.",
+  "dependencies": [
+    {
+      "package": "three",
+      "requested": "0.186.0",
+      "installed": "0.186.0",
+      "declaredLicence": "MIT"
+    }
+  ]
+}

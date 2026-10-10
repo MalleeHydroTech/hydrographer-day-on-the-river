@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "source": "3d/blender/browser_surface_maps.py",
+  "sourceSha256": "5c52ee365c3b40e7f9ddd005452a75083ee7e0ac77d2680dff47c43fbd378457",
+  "provenance": "Original deterministic material maps; bark albedo generated separately with Image Gen.",
+  "mapResolution": 1024,
+  "textureRecords": [
+    {
+      "family": "paint",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/paint-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33459,
+      "sha256": "7f6d569ff3ac7ad7ca59a7a4b2ee77284a4336d098480011fd49dbdad6116a58"
+    },
+    {
+      "family": "paint",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/paint-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "family": "paint",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/paint-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 57938,
+      "sha256": "8bb40c882a26a6ab4bc1789077252ffbb1684ca34eead3f7c3640b7504c13325"
+    },
+    {
+      "family": "metal",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/metal-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 152793,
+      "sha256": "ffa65bebe47ed2419b88fe3d03d520194a8c244c391a67cd6479c33bb963db4a"
+    },
+    {
+      "family": "metal",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/metal-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 80344,
+      "sha256": "b7c86873dd151d6106cdbd5b088718ea60aac420f29e65079a2162bdd816664b"
+    },
+    {
+      "family": "metal",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/metal-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 152826,
+      "sha256": "a4d56379dcaf8cde5fb001bc1c0b754eb6e8a46c99e065b3959b6f9cc58772b6"
+    },
+    {
+      "family": "rubber",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/rubber-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 108224,
+      "sha256": "9bc4b9c49e159f49a1b901fe53cb5f6f4821d1fb90307e053577755cb451d86d"
+    },
+    {
+      "family": "rubber",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/rubber-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 823453,
+      "sha256": "31e11f24242979a330c032cbb1e35bc16bd4541f7e5cc78f961180eba26422b8"
+    },
+    {
+      "family": "rubber",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/rubber-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 127223,
+      "sha256": "994a6ce3c51559694f8d830fc9e4ccea0765e5aa9cd0456f09278c94d5b8c705"
+    },
+    {
+      "family": "bark",
+      "kind": "albedo",
+      "file": "web/public/textures/redgum-bark-albedo.jpg",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 543732,
+      "sha256": "1ec76b79d21a491cfc6b97a49e207a3bf9e08545587e84aa35299d24efdcca2d",
+      "provenance": "Native Image Gen albedo, see 3d/art/textures provenance. No upscaling."
+    },
+    {
+      "family": "bark",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/bark-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 574778,
+      "sha256": "78704f4931f1e9c358c148668c59043bc75348f7b055f9fe843f85a748797731"
+    },
+    {
+      "family": "bark",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/bark-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 197312,
+      "sha256": "1ede8d581155cee3adece69ee0f1155a0be41816335f44c0e29b79811f23fe56"
+    },
+    {
+      "family": "cloth",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/cloth-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 115693,
+      "sha256": "6522cd988e94d24bf8d066746fa0e0d12d1d5817b609c0a18067ec1cbc5ed67d"
+    },
+    {
+      "family": "cloth",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/cloth-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 309427,
+      "sha256": "4a020d269abc6b508323e79769e80efc7b6c01a09a6fdb75dc61b7683b84696e"
+    },
+    {
+      "family": "cloth",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/cloth-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 94302,
+      "sha256": "4438ea9e70a1f356684b09f955a1f465a22dd6f98a4721ab55609598952b01f8"
+    },
+    {
+      "family": "foliage",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/foliage-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 48943,
+      "sha256": "82c7b52301abf6bce710b46d61ecaab3103349f30cd2ac3ea3194ed08b7ee2dd"
+    },
+    {
+      "family": "foliage",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/foliage-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 41774,
+      "sha256": "623d49285db93314c4672223d0d7dab48652c2fa026bc16f4331ea85ddfa6818"
+    },
+    {
+      "family": "foliage",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/foliage-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34536,
+      "sha256": "65eeed03ed6df8d84220899809c8cfdf937c527cfb69c2e52aea380df3bde1e1"
+    },
+    {
+      "family": "cod",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/cod-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99251,
+      "sha256": "1dc8da0d9ad5226df320d85e44141e8f6c0c1d82e3f65bb5ef38eeac84da8251"
+    },
+    {
+      "family": "cod",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/cod-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 272515,
+      "sha256": "fe1438a04b0f2e27d998b005bc30fadb8040d8180cc937f3234c6ce150a78bc5"
+    },
+    {
+      "family": "cod",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/cod-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 100750,
+      "sha256": "878c2209a8fc9b948ad646c0bff186f8a046ced979471ade76fe9beeed09d292"
+    },
+    {
+      "family": "brushed",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/brushed-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 106270,
+      "sha256": "edd11ede2f7605a7c2c251f8b912b94fff24c8d9977f45f47cc333bc69e7ba1b"
+    },
+    {
+      "family": "brushed",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/brushed-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "family": "brushed",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/brushed-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 208156,
+      "sha256": "de87a6b063e566f1882b8c4e30d82c32598d006ec9bb3a4369070bad953f9882"
+    },
+    {
+      "family": "concrete",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/concrete-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 228135,
+      "sha256": "f00449c5680d179b14e668d9c13955a7c6914513bbd2f8894ae863e4350fecc5"
+    },
+    {
+      "family": "concrete",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/concrete-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 487923,
+      "sha256": "ebbbdaaa84efd8ac621b8b7e0d26a8d47008ab3345043f2c66a6bf1259a6cab2"
+    },
+    {
+      "family": "concrete",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/concrete-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33305,
+      "sha256": "1b7239a7d5f38c291da0dd5859da6ef3004fdfcd7052f8457a0c350a91c4e4d1"
+    },
+    {
+      "family": "cast",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/cast-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 153507,
+      "sha256": "e2baef553a2cc2d55ed33f8747fca38e71b69390329ee62cfd53f930069a4eeb"
+    },
+    {
+      "family": "cast",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/cast-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 903799,
+      "sha256": "720a5aa00af547fd049acf8f21689ed0450820b9450598b32f67823246ee1dd4"
+    },
+    {
+      "family": "cast",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/cast-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 145298,
+      "sha256": "f6a92a06832f0d4395bf5ae2d7a172fd4069ccaff3fc6039cae769c6c057f049"
+    },
+    {
+      "family": "skin",
+      "kind": "albedo",
+      "file": "web/public/textures/model-surfaces/skin-albedo-1024.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 57479,
+      "sha256": "4ed4079f37395a67877a1e42a8f47ebfe482ad784355b4a848b6ce4065408efa"
+    },
+    {
+      "family": "skin",
+      "kind": "normal",
+      "file": "web/public/textures/model-surfaces/skin-normal-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 15960,
+      "sha256": "9d635534e475c7dc60f869767dbd9b0f37a94ddd7aa9a7b98642a6bd4febe8bc"
+    },
+    {
+      "family": "skin",
+      "kind": "orm",
+      "file": "web/public/textures/model-surfaces/skin-orm-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 90500,
+      "sha256": "cd998abf9c2260263ce0c91fae717b4198343d0909825dc5546c888a04f3c958"
+    }
+  ],
+  "metricTileSizeMetres": {
+    "metal": 0.24,
+    "rubber": 0.14,
+    "cloth": 0.16,
+    "paint": 0.38,
+    "bark": 1.25,
+    "foliage": 0.32,
+    "cod": 0.3,
+    "brushed": 0.06,
+    "concrete": 0.32,
+    "cast": 0.09,
+    "skin": 0.12
+  },
+  "limits": [
+    "Normal and roughness values are illustrative, not measured physical material scans.",
+    "Bark albedo retains its native resolution; no artificial upscaling.",
+    "Calibrated staff-gauge artwork is outside this surface pipeline."
+  ]
+}

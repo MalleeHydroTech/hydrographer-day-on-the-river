@@ -13,7 +13,6 @@
     "browser_tree_refinement.py": "ec079243517d93f3f6b45838b39a990e23cb45e85826e0a2e1a0cc5968436e4d",
     "browser_survey_refinement.py": "04f5e8de16724018392927a7d368390c3f6965e28ec6f7f72e98ef75b1ad1b1e"
   },
-  "seed": 425010,
   "blenderVersion": "5.2.1 LTS",
   "units": "metres",
   "authoringAxes": {
@@ -416,7 +415,7 @@
     "station_cabinet": "cabinet_door_hinge can rotate around glTF local Y; door shut by default.",
     "reference_bolt": "TBM 01 stainless dynabolt and flush identity tag in bedrock. Head top is local Y=0; embedded shank extends 0.052 m below. All tag geometry is below datum.",
     "adv_tripod": "Only Probe assembly starts with Probe. Existing depth offset moves the complete assembly once.",
-    "benchmark_marker": "BMGS425010 buried survey cover. Actual recessed survey point is local Y=0, surrounding grade +0.090 m. The 125 mm lid uses survey_lid_hinge, open rotation around local X -1.92 radians. The lid is not the datum.",
+    "benchmark_marker": "BMGS000902 buried survey cover. Actual recessed survey point is local Y=0, surrounding grade +0.090 m. The 125 mm lid uses survey_lid_hinge, open rotation around local X -1.92 radians. The lid is not the datum.",
     "murray_cod": "Forward +Z. cod_tail origin glTF [0,-0.004,-0.292]; yaw around local Y. cod_pectoral_L/R rotate gently around Y. Upright rounded caudal fin, not a horizontal fluke.",
     "vegetation": "Three eucalypts remain one instancable mesh each, with bark and foliage material groups."
   },

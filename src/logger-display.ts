@@ -53,7 +53,7 @@ export function drawLoggerDisplay(
     context.fillStyle = '#a4b587'; context.fillRect(0, 0, 512, 52);
     context.fillStyle = '#263728'; context.textBaseline = 'middle'; context.textAlign = 'left';
     if(menu){
-      context.font='bold 24px monospace';context.fillText('425010  RED GUM',22,28);
+      context.font='bold 24px monospace';context.fillText('000902  TAVI CREEK',22,28);
       context.font='40px monospace';
       if(menu.screen==='power'){
         context.fillText('POWER SUPPLY',22,82);

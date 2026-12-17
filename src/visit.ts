@@ -122,7 +122,7 @@ const permitted: Record<string, readonly SiteId[]> = {
 export const photoViews: Record<string, { site: SiteId; label: string }> = {
   surroundings: { site: 'vehicle', label: 'Site surroundings' },
   shelter: { site: 'shelter', label: 'Gauging station' },
-  benchmark: { site: 'benchmark', label: 'BMGS425010 reference mark' },
+  benchmark: { site: 'benchmark', label: 'BMGS000902 reference mark' },
   'benchmark-2': { site: 'benchmark-2', label: 'TBM 01 reference mark' },
   'cabinet-RV-101': { site: 'shelter', label: 'Cabinet before sensor exchange' },
   'cabinet-RV-204': { site: 'shelter', label: 'Cabinet after sensor exchange' },
@@ -291,7 +291,7 @@ export function applyVisitAction(state: VisitState, action: VisitAction): VisitS
           : 'Record all eight staff sights before closing the run.');
       const snapshot = { id: run.id, kind: state.surveyPerformed ? 'repeat' as const : 'initial' as const,
         time: visit.formatTime(state.timeMinutes), visitDate: state.visitDate, waterGaugeReadingMm: result.stageMm,
-        plateGraduationMm: result.plateMm, origin: 'BMGS425010' as const, timeMinutes: state.timeMinutes,
+        plateGraduationMm: result.plateMm, origin: 'BMGS000902' as const, timeMinutes: state.timeMinutes,
         revision: run.revision, fieldRun: run };
       const detail = `Eight observed sights${run.waterMethod === 'bed-depth' ? ' and two water depths' : ''}. Closure ${(result.closureMm! / 1000).toFixed(3)} m; SG1 ${(result.plateMm / 1000).toFixed(3)} m gauge.`;
       next = { ...state, activeLevelRun: null, surveyPerformed: true, surveyWaterGaugeReadingMm: result.stageMm,
@@ -332,8 +332,8 @@ export function applyVisitAction(state: VisitState, action: VisitAction): VisitS
       next = recordReading(state, 'arrival', 'staff', reading(action.value)); break;
     case 'logger-reading':
       next = recordReading(state, state.observationRevision === 0 ? 'arrival' : 'intermediate-1', 'logger', reading(action.value)); break;
-    case 'survey': next = visit.recordSurvey(state, action.site === 'benchmark-2' ? 'TBM 01' : 'BMGS425010'); break;
-    case 'repeat-survey': next = visit.repeatSurvey(state, action.site === 'benchmark-2' ? 'TBM 01' : 'BMGS425010'); break;
+    case 'survey': next = visit.recordSurvey(state, action.site === 'benchmark-2' ? 'TBM 01' : 'BMGS000902'); break;
+    case 'repeat-survey': next = visit.repeatSurvey(state, action.site === 'benchmark-2' ? 'TBM 01' : 'BMGS000902'); break;
     case 'view-gauge-check': next = visit.viewGaugeCheck(state); break;
     case 'gauge-reading': next = recordReading(state, 'intermediate-1', 'staff', reading(action.value)); break;
     case 'adjust-up': case 'adjust-down':

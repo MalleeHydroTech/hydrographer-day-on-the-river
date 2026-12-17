@@ -124,7 +124,7 @@ describe('supported-water survey capture UI', () => {
     let run = recordLevelSight(ui.state.activeLevelRun, 'water-a', 4124, 2);
     run = recordLevelWaterDepth(run, 'water-a', 80, 3);
     ui.state = {...ui.state, activeLevelRun: null, surveySnapshots: [{time: '09:00',
-      fieldRun: run, waterGaugeReadingMm: 456, plateGraduationMm: 992, origin: 'BMGS425010'}]};
+      fieldRun: run, waterGaugeReadingMm: 456, plateGraduationMm: 992, origin: 'BMGS000902'}]};
     ui.snapshotIndex = -1;
     const book = ui.levelPage();
     expect(tableRows(book)[0]).toContain('Depth');

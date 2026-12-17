@@ -93,10 +93,10 @@ export function calculateScore(state: VisitState): ScoreBreakdown {
     (snapshot.fieldRun ? snapshot.fieldRun.plateMm === 992 && fieldSurveyIsAccurate(snapshot.fieldRun)
       : !isObservedSurveyRun(state.runId) && snapshot.plateGraduationMm === 992)
     && !state.materialChanges.some(change => change.kind === "plate" && change.timeMinutes < snapshot.timeMinutes));
-  const surveyCredit = initialSurveys.some(snapshot => snapshot.origin === "BMGS425010") ? 60 : initialSurveys.length ? 35 : 0;
+  const surveyCredit = initialSurveys.some(snapshot => snapshot.origin === "BMGS000902") ? 60 : initialSurveys.length ? 35 : 0;
   add("datum-survey", "datum", "Establish the plate error", 60, surveyCredit,
-    surveyCredit === 35 ? "TBM 01 established the offset. Refer the survey to permanent BMGS425010 for the remaining 25 marks."
-      : "Survey the plate before moving it. Record both level setups and close to BMGS425010. Check the staff observations as well as closure.");
+    surveyCredit === 35 ? "TBM 01 established the offset. Refer the survey to permanent BMGS000902 for the remaining 25 marks."
+      : "Survey the plate before moving it. Record both level setups and close to BMGS000902. Check the staff observations as well as closure.");
   add("datum-plate", "datum", "Correct the 8 mm low plate", 170, state.adjustmentMm === 8,
     "The plate began 8 mm low. Raise it by 8 mm so its graduations represent the established gauge datum.");
   add("datum-direction", "datum", "Correct first movement", 20,

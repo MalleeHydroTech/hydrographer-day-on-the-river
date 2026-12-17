@@ -7,7 +7,7 @@ export function isFieldSite(id:SiteId):id is LandmarkId { return !['fishing','gc
 export interface SitePoint { id: SiteId; name: string; x: number; z: number; radius: number }
 export const SITE: Record<SiteId, SitePoint> = {
   vehicle: { id: 'vehicle', name: 'Field vehicle', x: -13, z: 9, radius: 3.1 },
-  benchmark: { id: 'benchmark', name: 'BMGS425010', x: -8.5-14/Math.sqrt(2), z: -3-14/Math.sqrt(2), radius: 2.3 },
+  benchmark: { id: 'benchmark', name: 'BMGS000902', x: -8.5-14/Math.sqrt(2), z: -3-14/Math.sqrt(2), radius: 2.3 },
   'benchmark-2': { id: 'benchmark-2', name: 'TBM 01', x: -8.5+12/Math.sqrt(2), z: -3+12/Math.sqrt(2), radius: 2.2 },
   shelter: { id: 'shelter', name: 'Gauging station', x: -8.5, z: -3, radius: 2.7 },
   gauge: { id: 'gauge', name: 'Staff gauge', x: -1.65, z: -1.1, radius: 2.4 },

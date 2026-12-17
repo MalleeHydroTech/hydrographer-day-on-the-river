@@ -2,7 +2,7 @@ import {centre,halfWidth,trackDistance,SITE,terrainHeight} from './site';
 
 /** The rendered scene and survey replay consume the same ordered placements.
  * Keep rejection branches and random draws here, independent of Three.js. */
-export function random(seed=425010){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+export function random(seed=0x67c32){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
 export type LayoutRandom=()=>number;
 export function waterParticles(rnd:LayoutRandom){
   return Array.from({length:420},(_,i)=>{

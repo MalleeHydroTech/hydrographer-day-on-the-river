@@ -13,7 +13,7 @@ export function createBenchmarkWitnessFace(): T.Mesh {
   ctx.fillStyle = '#34372d'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.font = 'bold 23px sans-serif'; ctx.fillText('SURVEY', 64, 80);
   ctx.font = 'bold 52px sans-serif'; ctx.fillText('BM', 64, 184);
-  ctx.font = '21px sans-serif'; ctx.fillText('425010', 64, 290);
+  ctx.font = '21px sans-serif'; ctx.fillText('000902', 64, 290);
   const map = new T.CanvasTexture(canvas); map.colorSpace = T.SRGBColorSpace;
   const marker = new T.Mesh(new T.PlaneGeometry(.09, .20), new T.MeshStandardMaterial({ map, roughness: .96, metalness: .06, side: T.DoubleSide }));
   marker.name = 'Permanent benchmark witness face'; marker.position.set(.32, .54, -.125);

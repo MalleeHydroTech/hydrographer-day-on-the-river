@@ -53,7 +53,7 @@ describe('observed two-setup level run', () => {
     const completedAt = f.state.timeMinutes;
     f.take('complete-level-run', 'benchmark-2');
     expect(f.state).toMatchObject({ activeLevelRun: null, surveyPerformed: true, surveyWaterGaugeReadingMm: 456 });
-    expect(f.state.surveySnapshots[0]).toMatchObject({ origin: 'BMGS425010', plateGraduationMm: 992, waterGaugeReadingMm: 456, timeMinutes: completedAt });
+    expect(f.state.surveySnapshots[0]).toMatchObject({ origin: 'BMGS000902', plateGraduationMm: 992, waterGaugeReadingMm: 456, timeMinutes: completedAt });
     expect(surveyCredit(f.state)).toBe(60);
     f.take('finish', 'vehicle');
     expect(f.state.finished).toBe(true);
@@ -174,7 +174,7 @@ describe('supported bed-contact water observations',()=>{
     f.take('record-level-sight','benchmark',4124,'water-a');
     let run=f.state.activeLevelRun!;
     expect(levelSightComplete(run,'water-a')).toBe(false);
-    expect(fieldLevelRows(run).map(row=>[row.point,row.rlGaugeMm])).toEqual([['BMGS425010',3000],['Water bed',376]]);
+    expect(fieldLevelRows(run).map(row=>[row.point,row.rlGaugeMm])).toEqual([['BMGS000902',3000],['Water bed',376]]);
     expect(fieldLevelResults(run).stageMm).toBeNull();
     f.take('record-level-water-depth','benchmark',80,'water-a');
     run=f.state.activeLevelRun!;

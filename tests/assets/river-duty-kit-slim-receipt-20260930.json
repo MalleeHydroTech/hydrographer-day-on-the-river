@@ -1,6 +1,6 @@
 {
-  "sourceSha256": "62e1619a7bb5937e825b55fc67f8567dfa27b35e0ec8fe2b8ba643b247536055",
-  "outputSha256": "145f680ac706e32c43aa599b35353edd4db8e72f50509061802e8653e04c2de1",
+  "sourceSha256": "e939fd7000d1d9f30e7a2c0a0b58e474941de4a15e462e0c501626c637c5ef58",
+  "outputSha256": "d21e7a0d78a31bdc1283e1f1bc4c1e0adb72ffbcf1e825dfdf6dad9a9dac3f59",
   "sourceBytes": 11154192,
   "outputBytes": 6379532,
   "savedBytes": 4774660,
@@ -486,7 +486,7 @@
   },
   "source": "External authoring input: river-duty-kit-full-20260930.glb",
   "baseline": "External authoring input: river-duty-kit-full-20260930.glb",
-  "baselineSha256": "62e1619a7bb5937e825b55fc67f8567dfa27b35e0ec8fe2b8ba643b247536055",
+  "baselineSha256": "e939fd7000d1d9f30e7a2c0a0b58e474941de4a15e462e0c501626c637c5ef58",
   "maintainedAuthoringSource": "External authoring input: RiverDuty_Browser_Kit_v001.blend",
   "authoringSourceSha256": "22c30a635f7e995d8f81327c8d9af844e2abfd966f60cd863cabcb1fa395de46",
   "sourceScript": "External authoring input: build_browser_assets.py",

@@ -363,7 +363,7 @@ export function inspectLandmark(state: VisitState, landmarkId: LandmarkId): Visi
   const details: Record<LandmarkId, string> = {
     vehicle: "The field vehicle is clear and ready for the return trip.",
     shelter: "The shelter holds the water-level pressure sensor, certificate label and site record. The installation is intact.",
-    benchmark: "BMGS425010 is the recessed survey pin beneath the hinged cover, 14 m NW of the shelter.",
+    benchmark: "BMGS000902 is the recessed survey pin beneath the hinged cover, 14 m NW of the shelter.",
     "benchmark-2": "TBM 01 is the temporary reference point, a bolt in exposed bedrock 12 m SE of the shelter.",
     gauge: "The single staff gauge reaches the water edge. Record its arrival reading before any change.",
     "shallow-section": "Max depth 0.35 m; velocity 0.40 m/s; firm bed; access cleared.",
@@ -460,7 +460,7 @@ export function recordFreshGaugeObservation(
   return observed === state ? state : verifyGaugeAdjustment(observed);
 }
 
-export function recordSurvey(state: VisitState, origin: SurveyOrigin = "BMGS425010"): VisitState {
+export function recordSurvey(state: VisitState, origin: SurveyOrigin = "BMGS000902"): VisitState {
   if (!state.inspected[origin === "TBM 01" ? "benchmark-2" : "benchmark"]) return state;
   if (state.surveyPerformed) return repeatSurvey(state, origin);
   const surveyWaterGaugeReadingMm = currentWaterStageMm(state);
@@ -494,7 +494,7 @@ export function recordSurvey(state: VisitState, origin: SurveyOrigin = "BMGS4250
   ), "datum", "survey-findings", "Survey findings", "Closed level-book evidence recorded.");
 }
 
-export function repeatSurvey(state: VisitState, origin: SurveyOrigin = "BMGS425010"): VisitState {
+export function repeatSurvey(state: VisitState, origin: SurveyOrigin = "BMGS000902"): VisitState {
   if (!state.inspected[origin === "TBM 01" ? "benchmark-2" : "benchmark"]) return state;
   if (!state.surveyPerformed) return recordSurvey(state, origin);
   const currentWaterGaugeReadingMm = currentWaterStageMm(state);

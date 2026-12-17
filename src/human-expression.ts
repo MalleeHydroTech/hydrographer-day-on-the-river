@@ -3,7 +3,7 @@ import {Mesh,type Object3D} from 'three';
 // Fixed irregular timing makes seeking and replay deterministic. The short
 // table repeats after several minutes, with all inter-blink gaps 3.2-6.6 s.
 const starts=new Float64Array(33);
-let seed=425010;
+let seed=0x67c32;
 for(let i=1;i<starts.length;i++){
   seed=(Math.imul(seed,1664525)+1013904223)>>>0;
   starts[i]=starts[i-1]+3.2+(seed/4294967296)*3.4;

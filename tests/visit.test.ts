@@ -141,7 +141,7 @@ describe('free-choice hydrometric visit rules', () => {
     expect(f.actions.filter(entry => entry.type === 'check-level-bubble')).toHaveLength(8);
     expect(f.actions.filter(entry => entry.type === 'check-staff-plumb')).toHaveLength(8);
     expect(f.actions.some(entry => ['survey', 'repeat-survey'].includes(entry.type))).toBe(false);
-    expect(f.state.surveySnapshots[0]).toMatchObject({ plateGraduationMm: 992, waterGaugeReadingMm: 456, origin: 'BMGS425010' });
+    expect(f.state.surveySnapshots[0]).toMatchObject({ plateGraduationMm: 992, waterGaugeReadingMm: 456, origin: 'BMGS000902' });
     expect(f.state.finished).toBe(true);
     expect(calculateScore(f.state)).toMatchObject({ total: 1000, maximum: 1000, missed: [] });
     const replayed = f.actions.reduce(applyVisitAction, initial(f.state.runId));
@@ -201,7 +201,7 @@ describe('free-choice hydrometric visit rules', () => {
     expect(f.state.surveySnapshots[0].origin).toBe('TBM 01');
     const book = createLevelBookRows(456, 992, 'TBM 01');
     expect(book[0].point).toBe('TBM 01'); expect(book.at(-1)?.point).toBe('TBM 01');
-    expect(book.some(row => row.point === 'BMGS425010')).toBe(false);
+    expect(book.some(row => row.point === 'BMGS000902')).toBe(false);
     expect(calculateSurveyChecks(book).closed).toBe(true);
     expect(calculateScore(f.state).missed[0].feedback).toContain('25 marks');
   });
@@ -217,10 +217,10 @@ describe('free-choice hydrometric visit rules', () => {
     expect(earned(f.state, 'datum-survey')).toBe(35);
     f.inspect('benchmark'); f.take('repeat-survey', 'benchmark');
     expect(earned(f.state, 'datum-survey')).toBe(60);
-    expect(f.state.surveySnapshots.map(snapshot => snapshot.origin)).toEqual(['TBM 01', 'BMGS425010']);
+    expect(f.state.surveySnapshots.map(snapshot => snapshot.origin)).toEqual(['TBM 01', 'BMGS000902']);
   });
 
-  it.each(['BMGS425010', 'TBM 01'] as const)('keeps a closed survey at changed stage and plate for %s', origin => {
+  it.each(['BMGS000902', 'TBM 01'] as const)('keeps a closed survey at changed stage and plate for %s', origin => {
     const rows = createLevelBookRows(406, 1000, origin);
     expect(calculateSurveyChecks(rows).closed).toBe(true);
     expect(rows.filter(row => row.point === 'WL1').every(row => row.rlGaugeMm === 406)).toBe(true);

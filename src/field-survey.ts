@@ -8,14 +8,14 @@ import { legacyTerrainHeight, terrainHeight } from './site';
 
 /** Authored two-setup loop. The staff foot is the surveyed point, never the mesh centre. */
 export const LEVEL_SIGHTS = [
-  { id: 'bm-bs', setup: 1, site: 'benchmark', point: 'BMGS425010', kind: 'Backsight', field: 'bsMm' },
+  { id: 'bm-bs', setup: 1, site: 'benchmark', point: 'BMGS000902', kind: 'Backsight', field: 'bsMm' },
   { id: 'plate-a', setup: 1, site: 'benchmark', point: 'SG1, 1.000 m graduation', kind: 'Intermediate sight', field: 'isMm' },
   { id: 'water-a', setup: 1, site: 'benchmark', point: 'Water surface', kind: 'Intermediate sight', field: 'isMm' },
   { id: 'tbm-fs', setup: 1, site: 'benchmark', point: 'TBM 01', kind: 'Foresight', field: 'fsMm' },
   { id: 'tbm-bs', setup: 2, site: 'benchmark-2', point: 'TBM 01', kind: 'Backsight', field: 'bsMm' },
   { id: 'plate-b', setup: 2, site: 'benchmark-2', point: 'SG1, 1.000 m graduation', kind: 'Intermediate sight', field: 'isMm' },
   { id: 'water-b', setup: 2, site: 'benchmark-2', point: 'Water surface', kind: 'Intermediate sight', field: 'isMm' },
-  { id: 'bm-fs', setup: 2, site: 'benchmark-2', point: 'BMGS425010', kind: 'Foresight', field: 'fsMm' },
+  { id: 'bm-fs', setup: 2, site: 'benchmark-2', point: 'BMGS000902', kind: 'Foresight', field: 'fsMm' },
 ] as const;
 export type LevelSightId = typeof LEVEL_SIGHTS[number]['id'];
 export type WaterLevelSightId = 'water-a' | 'water-b';
@@ -326,7 +326,7 @@ export function fieldLevelResults(run: FieldLevelRun) {
   const rows = fieldLevelRows(run);
   const plate = rows.filter(row => row.point.startsWith('SG1'));
   const water = rows.filter(row => row.point === 'Water surface');
-  const closure = rows.find(row => row.point === 'BMGS425010' && row.setup === '2');
+  const closure = rows.find(row => row.point === 'BMGS000902' && row.setup === '2');
   return { rows, complete: fieldSetupComplete(run, 1) && fieldSetupComplete(run, 2),
     closureMm: closure ? closure.rlGaugeMm - (run.benchmarkMm??3000) : null,
     plateMm: plate.length === 2 ? Math.round((plate[0].rlGaugeMm + plate[1].rlGaugeMm) / 2) : null,

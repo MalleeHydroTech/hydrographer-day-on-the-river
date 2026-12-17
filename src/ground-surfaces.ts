@@ -25,7 +25,7 @@ function noise(x: number, z: number, seed: number) {
 /** Bank gravel, gum litter, compacted track and exposed control rock, in that order. */
 export function groundBlendAtBaseline(x: number, z: number, distanceToTrail = trackDistance(x, z)): readonly [number, number, number, number] {
   const bankDistance = Math.abs(x - centre(z)) - halfWidth(z);
-  const patch = .56 * noise(x * .095, z * .095, 425010) + .44 * noise(x * .27, z * .27, 815);
+  const patch = .56 * noise(x * .095, z * .095, 0x67c32) + .44 * noise(x * .27, z * .27, 815);
   const bank = 1 - smooth(.05, 3.8, bankDistance + (patch - .5) * .7);
   const trail = (1 - smooth(.55, 1.85, distanceToTrail + (patch - .5) * .16)) * smooth(.1, 1.35, bankDistance);
   const rock = Math.exp(-(((z - 12) / 4.8) ** 2)) * (1 - smooth(1.2, 3.3, bankDistance)) * .82;

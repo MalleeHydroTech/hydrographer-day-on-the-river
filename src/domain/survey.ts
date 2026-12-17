@@ -16,7 +16,7 @@ export interface LevelBookRow {
 export const SURVEY_BOOK_FIXTURE = {
   gaugeZeroGaugeMm: 0,
   gaugeZeroAhdMm: 100_000,
-  benchmarkPointId: "BMGS425010",
+  benchmarkPointId: "BMGS000902",
   referencePointId: "TBM 01",
   gaugePointId: "GP1",
   staffGaugePointId: "SG1",
@@ -46,7 +46,7 @@ export const SURVEY_BOOK_FIXTURE = {
 export function createLevelBookRows(
   waterGaugeReadingMm: number = SURVEY_BOOK_FIXTURE.initialWaterGaugeReadingMm,
   plateGraduationMm: number = SURVEY_BOOK_FIXTURE.measuredPlateGraduationMm,
-  origin: SurveyOrigin = "BMGS425010",
+  origin: SurveyOrigin = "BMGS000902",
 ): readonly LevelBookRow[] {
   const waterDeltaMm = SURVEY_BOOK_FIXTURE.initialWaterGaugeReadingMm - waterGaugeReadingMm;
   const authoredRows: LevelBookRow[] = [

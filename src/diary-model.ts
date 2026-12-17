@@ -35,7 +35,7 @@ function texture(kind: 'cover' | 'page' | 'edges', pageIndex = 0) {
   } else {
     for(let i=0;i<19;i++){const y=160+i*40;ctx.strokeStyle='#7d9b9b65';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(48,y);ctx.lineTo(w-40,y);ctx.stroke();}
     ctx.strokeStyle='#a76c645c';ctx.beginPath();ctx.moveTo(78,110);ctx.lineTo(78,h-45);ctx.stroke();
-    ctx.fillStyle='#415752';ctx.font='italic 36px cursive';ctx.fillText('Red Gum Reach',105,100);
+    ctx.fillStyle='#415752';ctx.font='italic 36px cursive';ctx.fillText('Tavi Creek at Noli',105,100,610);
     ctx.font='italic 29px cursive';
     const lines=FIELD_DIARY_PAGES[pageIndex] ?? FIELD_DIARY_PAGES[0];
     lines.forEach((line,i)=>{ctx.save();ctx.translate(103,154+i*40);ctx.rotate((i%3-1)*.005);ctx.fillText(line,0,0);ctx.restore();});

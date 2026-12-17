@@ -86,11 +86,11 @@ describe('manual staff-plumb survey UI',()=>{
     expect(ui.state.activeLevelRun.readings['bm-bs'].valueMm).toBe(1500);
     const rows=tableRows(ui.fieldLevelTable(ui.state.activeLevelRun));
     expect(rows[0]).toContain('Staff');
-    const observed=rows.find(row=>row[0]==='BMGS425010'&&row[1]==='1')!;
+    const observed=rows.find(row=>row[0]==='BMGS000902'&&row[1]==='1')!;
     expect(observed[2]).toBe('1.500');
     expect(observed.at(-1)).toBe('Unchecked');
     sight.onStaffTurn!('fore',0);sight.onStaffCheck!();
-    expect(tableRows(ui.fieldLevelTable(ui.state.activeLevelRun)).find(row=>row[0]==='BMGS425010'&&row[1]==='1')!.at(-1)).toBe('Resight');
+    expect(tableRows(ui.fieldLevelTable(ui.state.activeLevelRun)).find(row=>row[0]==='BMGS000902'&&row[1]==='1')!.at(-1)).toBe('Resight');
     sight.onRecord(1499);
     expect(ui.state.activeLevelRun.readings['bm-bs'].valueMm).toBe(1499);
   });

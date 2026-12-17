@@ -35,7 +35,7 @@ export interface RawHeadObservation {
   revision: number;
 }
 export type ReadingPhase = "arrival" | "intermediate" | "departure";
-export type SurveyOrigin = "BMGS425010" | "TBM 01";
+export type SurveyOrigin = "BMGS000902" | "TBM 01";
 export interface ReadingObservation {
   id: string;
   rowId: string;

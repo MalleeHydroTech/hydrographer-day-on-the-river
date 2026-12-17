@@ -115,7 +115,7 @@ export class FieldInterface {
   private spotDisplayTimer = 0;
 
   constructor(private world: RiverWorld) {
-    this.root.innerHTML = `<header class="hud" hidden><div class="wordmark">Hydrographer<span class="site-label">425010 · Red Gum Reach</span></div><nav class="hud-actions" aria-label="Field tools"><button data-ui="notebook" title="Field book (N)" aria-label="Field book">${icon('book')}<span class="button-label">Field book</span></button><button data-ui="scores" title="High scores" aria-label="Scores">${icon('scores')}<span class="button-label">Scores</span></button><button data-ui="help" class="icon help-button" title="Help" aria-label="Help"><span aria-hidden="true">?</span></button></nav></header><button class="bubble" hidden></button><section class="context-panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden></section><dialog aria-labelledby="dialog-title"></dialog><div class="toast" role="status" aria-live="polite" hidden></div>`;
+    this.root.innerHTML = `<header class="hud" hidden><div class="wordmark">Hydrographer<span class="site-label">000902 · Tavi Creek at Noli</span></div><nav class="hud-actions" aria-label="Field tools"><button data-ui="notebook" title="Field book (N)" aria-label="Field book">${icon('book')}<span class="button-label">Field book</span></button><button data-ui="scores" title="High scores" aria-label="Scores">${icon('scores')}<span class="button-label">Scores</span></button><button data-ui="help" class="icon help-button" title="Help" aria-label="Help"><span aria-hidden="true">?</span></button></nav></header><button class="bubble" hidden></button><section class="context-panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden></section><dialog aria-labelledby="dialog-title"></dialog><div class="toast" role="status" aria-live="polite" hidden></div>`;
     this.panel = this.root.querySelector('.context-panel')!;
     this.bubble = this.root.querySelector('.bubble')!;
     this.dialog = this.root.querySelector('dialog')!;
@@ -430,7 +430,7 @@ this.showDialog('welcome', 'Hydrographer', `<h1>A Day on the River</h1><p>Routin
         const occupationSetup=this.nearbyLevelSetup();
         if(s.activeLevelRun?.occupations&&occupationSetup!==null)return `<div class="actions"><button class="secondary" data-ui="survey-scope">Use level</button><button class="quiet" data-ui="level-book">Level book</button></div>`;
         const surveyReason = !s.surveyKitCarried ? 'Level kit is in the vehicle.'
-          : !s.activeLevelRun && !first ? 'No level run started at BMGS425010.'
+          : !s.activeLevelRun && !first ? 'No level run started at BMGS000902.'
           : s.activeLevelRun?.occupations?.[1]&&!fieldSetupComplete(s.activeLevelRun,1) ? 'Return to setup 1 to finish its sights.' : '';
         const markMm=first?Math.round(SURVEY_MARKS.benchmark.contactElevation*1000):2500;
         const moveSecond=!!s.activeLevelRun?.occupations&&fieldSetupComplete(s.activeLevelRun,1)&&!s.activeLevelRun.occupations[2];
@@ -639,7 +639,7 @@ this.showDialog('welcome', 'Hydrographer', `<h1>A Day on the River</h1><p>Routin
 
   private showSiteHistory():void {
     const s=this.state;
-    this.showDialog('site-history','425010 - Site record',`<article class="visit-sheet"><h3>Red Gum Reach</h3><dl class="data-list"><dt>Level system</dt><dd>HS40 / WL3100, iRIS 270</dd><dt>Reference</dt><dd>Fixed GCO lower interface</dd><dt>Orifice datum</dt><dd>-0.250 m, gauge datum</dd><dt>GCO height</dt><dd>0.110 m</dd><dt>Manual check</dt><dd>Height above GCO top + 0.110 m = raw head</dd></dl><h3>Site history</h3><p>Permanent survey mark BMGS425010. Bedrock reference TBM 01. GCO supported on driven galvanised posts.</p><h3>This visit</h3>${s.evidenceEvents.length?`<ul>${s.evidenceEvents.map(item=>`<li>${esc(item.time)}: ${esc(item.label)}. ${esc(item.detail)}</li>`).join('')}</ul>`:'<p>No site work recorded.</p>'}</article>`);
+    this.showDialog('site-history','000902 - Site record',`<article class="visit-sheet"><h3>Tavi Creek at Noli</h3><dl class="data-list"><dt>Level system</dt><dd>HS40 / WL3100, iRIS 270</dd><dt>Reference</dt><dd>Fixed GCO lower interface</dd><dt>Orifice datum</dt><dd>-0.250 m, gauge datum</dd><dt>GCO height</dt><dd>0.110 m</dd><dt>Manual check</dt><dd>Height above GCO top + 0.110 m = raw head</dd></dl><h3>Site history</h3><p>Permanent survey mark BMGS000902. Bedrock reference TBM 01. GCO supported on driven galvanised posts.</p><h3>This visit</h3>${s.evidenceEvents.length?`<ul>${s.evidenceEvents.map(item=>`<li>${esc(item.time)}: ${esc(item.label)}. ${esc(item.detail)}</li>`).join('')}</ul>`:'<p>No site work recorded.</p>'}</article>`);
   }
 
   private instrumentEntry(action:string,label:string,unit:string,value:string,enabled:boolean,timeMinutes?:number):string {
@@ -753,7 +753,7 @@ this.showDialog('welcome', 'Hydrographer', `<h1>A Day on the River</h1><p>Routin
     if (this.state.finished) { this.showNotebook('levels'); return; }
     const site = this.openSite ?? this.nearby;
     if (!this.state.activeLevelRun) {
-      if (!site || !['benchmark', 'benchmark-2'].includes(site.id)) { this.toast('Start the level run at BMGS425010.', true); return; }
+      if (!site || !['benchmark', 'benchmark-2'].includes(site.id)) { this.toast('Start the level run at BMGS000902.', true); return; }
       if (!this.act('start-level-run', undefined, false)) return;
     }
     const run = this.state.activeLevelRun!;
@@ -867,8 +867,8 @@ this.showDialog('welcome', 'Hydrographer', `<h1>A Day on the River</h1><p>Routin
     const rows = snapshot.fieldRun ? fieldLevelRows(snapshot.fieldRun) : createLevelBookRows(snapshot.waterGaugeReadingMm, snapshot.plateGraduationMm, snapshot.origin);
     const bedDepth = snapshot.fieldRun?.waterMethod === 'bed-depth';
     const checks = calculateSurveyChecks(rows);
-    return `${activeBook}<div class="record-summary"><label class="small-text" for="survey-snapshot">Level run <select id="survey-snapshot" data-setting="snapshot">${snapshots.map((item, i) => `<option value="${i}"${i === index ? ' selected' : ''}>${esc(item.origin ?? 'BMGS425010')} · ${item.time}</option>`).join('')}</select></label></div>
-      <p class="small-text muted">425010 · Gauge zero ${formatMetres(SURVEY_BOOK_FIXTURE.gaugeZeroAhdMm)} AHD. Levels and staff readings in metres.</p>
+    return `${activeBook}<div class="record-summary"><label class="small-text" for="survey-snapshot">Level run <select id="survey-snapshot" data-setting="snapshot">${snapshots.map((item, i) => `<option value="${i}"${i === index ? ' selected' : ''}>${esc(item.origin ?? 'BMGS000902')} · ${item.time}</option>`).join('')}</select></label></div>
+      <p class="small-text muted">000902 · Gauge zero ${formatMetres(SURVEY_BOOK_FIXTURE.gaugeZeroAhdMm)} AHD. Levels and staff readings in metres.</p>
       <div class="table-wrap"><table class="level-book"><thead><tr><th>Point</th><th>Set</th><th class="num">BS</th><th class="num">IS</th><th class="num">FS</th>${bedDepth ? '<th class="num">Depth</th>' : ''}<th class="num">Rise</th><th class="num">Fall</th><th class="num">RL gauge</th><th class="num">RL AHD</th><th>Remarks</th></tr></thead><tbody>${rows.map(row => {
         const depth = bedDepth && row.point === 'Water surface' ? snapshot.fieldRun?.waterDepths?.[row.setup === '1' ? 'water-a' : 'water-b']?.valueMm ?? null : null;
         return `<tr><td>${esc(row.point)}</td><td>${esc(row.setup)}</td>${[row.bsMm, row.isMm, row.fsMm, ...(bedDepth ? [depth] : []), row.riseMm, row.fallMm, row.rlGaugeMm, row.rlAhdMm].map(value => `<td class="num">${number(value)}</td>`).join('')}<td class="remarks">${esc(row.remarks)}</td></tr>`;
@@ -949,7 +949,7 @@ this.showDialog('welcome', 'Hydrographer', `<h1>A Day on the River</h1><p>Routin
       return `<section class="review-category"><header><h3>${esc(category.label)}</h3><strong>${category.earned} / ${category.maximum}</strong></header>
         ${lost.length ? `<ul class="review-losses">${lost.map(item => `<li><div><strong>${esc(item.label)}</strong><span>${item.maximum - item.earned} mark${item.maximum - item.earned === 1 ? '' : 's'} lost</span></div><p>${esc(item.feedback)}</p></li>`).join('')}</ul>` : '<p class="review-complete">Full marks.</p>'}</section>`;
     }).join('');
-    this.showDialog('review', 'Visit review', `<div class="record-summary"><p class="score-total">${score.total}<small> / ${score.maximum}</small></p><span>425010</span></div>${categories}
+    this.showDialog('review', 'Visit review', `<div class="record-summary"><p class="score-total">${score.total}<small> / ${score.maximum}</small></p><span>000902</span></div>${categories}
       <div class="score-submit"><h3>High scores</h3>${submitted ? `<p class="notice">Score saved for <strong>${esc(this.state.scoreAlias)}</strong>.</p><button class="secondary" data-ui="scores">View score board</button>` : this.run ? `<form data-score><label for="score-name">Name</label><input id="score-name" name="name" type="text" maxlength="80" autocomplete="off" autocapitalize="words" spellcheck="false" required><div class="actions"><button type="submit">Submit score</button></div></form>` : '<p class="notice">Shared scores are unavailable for this run.</p>'}</div>
       <footer class="dialog-foot"><button class="secondary small" data-ui="notebook">Field book</button><button data-ui="restart">New visit</button></footer>`);
 
@@ -1029,7 +1029,7 @@ this.showDialog('help', 'Help', `<label class="settings-row"><span><strong>Sound
     }
     this.dialogKind = kind;
     this.dialog.className = welcome ? 'welcome' : ['help', 'yowie', 'snake', 'drop-bear'].includes(kind) ? 'compact-dialog' : kind==='meter' ? 'meter-dialog' : kind==='notebook'?'notebook-dialog':'';
-    this.dialog.innerHTML = `<header class="dialog-head"><div><h2 id="dialog-title" tabindex="-1">${esc(title)}</h2>${kind==='notebook'?'<p class="book-site">425010 · Red Gum Reach</p>':''}</div>${welcome || ['yowie', 'snake', 'drop-bear'].includes(kind) ? '' : `<button class="close" data-ui="close-dialog" aria-label="Close ${kind==='notebook'?'field book':'dialog'}">×</button>`}</header><div class="dialog-body">${body}</div>`;
+    this.dialog.innerHTML = `<header class="dialog-head"><div><h2 id="dialog-title" tabindex="-1">${esc(title)}</h2>${kind==='notebook'?'<p class="book-site">000902 · Tavi Creek at Noli</p>':''}</div>${welcome || ['yowie', 'snake', 'drop-bear'].includes(kind) ? '' : `<button class="close" data-ui="close-dialog" aria-label="Close ${kind==='notebook'?'field book':'dialog'}">×</button>`}</header><div class="dialog-body">${body}</div>`;
     if (!wasOpen) this.dialog.showModal();
     else {
       const replacement = focusedId ? this.dialog.querySelector<HTMLElement>(`#${CSS.escape(focusedId)}`)

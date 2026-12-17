@@ -218,8 +218,8 @@
     },
     {
       "file": "public/models/lossless/river-duty-kit.glb.gz",
-      "bytes": 4687858,
-      "sha256": "bf3e3f67b5b40e403c55fb7d1e52b52965c5f40fa62924bc64cdacd2e1beb180"
+      "bytes": 4687857,
+      "sha256": "4cf6528fe3959af42bb2a5e9abafbdb9d970d51f26092db955f7b7651c166519"
     },
     {
       "file": "public/models/lossless/river-understorey-lod.glb.gz",
@@ -269,7 +269,7 @@
     {
       "file": "public/models/river-duty-kit.glb",
       "bytes": 6379532,
-      "sha256": "145f680ac706e32c43aa599b35353edd4db8e72f50509061802e8653e04c2de1"
+      "sha256": "d21e7a0d78a31bdc1283e1f1bc4c1e0adb72ffbcf1e825dfdf6dad9a9dac3f59"
     },
     {
       "file": "public/models/river-understorey-lod.glb",
@@ -303,13 +303,13 @@
     },
     {
       "file": "public/photos/benchmark-cover.jpg",
-      "bytes": 665810,
-      "sha256": "297c76fb529bfaa3e6a8b33e3043d8ecc850449b7268a31083a9b89613fb84ff"
+      "bytes": 786477,
+      "sha256": "2df5894b70155e021018b4991102f7840a1c61762289c69dbbdbcc1d194a7072"
     },
     {
       "file": "public/photos/benchmark.jpg",
-      "bytes": 741333,
-      "sha256": "d563b94baa75f5eeadaa2daa94f40b3f8f518e8884fa996556480b17b72e920a"
+      "bytes": 786477,
+      "sha256": "2df5894b70155e021018b4991102f7840a1c61762289c69dbbdbcc1d194a7072"
     },
     {
       "file": "public/photos/cabinet.jpg",
@@ -644,7 +644,7 @@
     {
       "file": "tests/assets/river-duty-kit-full-20260930.glb",
       "bytes": 11154192,
-      "sha256": "62e1619a7bb5937e825b55fc67f8567dfa27b35e0ec8fe2b8ba643b247536055"
+      "sha256": "e939fd7000d1d9f30e7a2c0a0b58e474941de4a15e462e0c501626c637c5ef58"
     }
   ]
 }

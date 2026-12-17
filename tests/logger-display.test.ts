@@ -29,10 +29,10 @@ describe('shared logger LCD surface', () => {
       expect(canvas.restore).toHaveBeenCalledOnce();
       return canvas.fillText.mock.calls.map(call=>call[0]);
     };
-    expect(paint('power')).toEqual(['425010  RED GUM','POWER SUPPLY','Battery   13.2 V','Solar     18.4 V']);
-    expect(paint('sensors',1)).toEqual(['425010  RED GUM','SENSORS','  Raw level','> Gauge height']);
-    expect(paint('reading',0)).toEqual(['425010  RED GUM','RAW LEVEL','0.706 m']);
-    expect(paint('reading',1)).toEqual(['425010  RED GUM','GAUGE HEIGHT','0.456 m']);
+    expect(paint('power')).toEqual(['000902  TAVI CREEK','POWER SUPPLY','Battery   13.2 V','Solar     18.4 V']);
+    expect(paint('sensors',1)).toEqual(['000902  TAVI CREEK','SENSORS','  Raw level','> Gauge height']);
+    expect(paint('reading',0)).toEqual(['000902  TAVI CREEK','RAW LEVEL','0.706 m']);
+    expect(paint('reading',1)).toEqual(['000902  TAVI CREEK','GAUGE HEIGHT','0.456 m']);
     expect(JSON.stringify(f.state)).toBe(before);
     f.take('inspect','control');f.take('clear-control','control');f.take('settle-control','control');
     expect(paint('reading',0).at(-1)).toBe('0.656 m');

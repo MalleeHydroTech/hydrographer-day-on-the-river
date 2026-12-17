@@ -7,14 +7,14 @@
   "startup": {
     "modelCount": 11,
     "originalBytes": 37343052,
-    "compressedBytes": 22366434,
-    "savedBytes": 14976618,
+    "compressedBytes": 22366433,
+    "savedBytes": 14976619,
     "reductionPercent": 40.11
   },
   "allModels": {
     "modelCount": 12,
     "originalBytes": 43721060,
-    "compressedBytes": 26226221
+    "compressedBytes": 26226220
   },
   "embeddedImageCopies": 70,
   "uniqueEmbeddedImages": 61,
@@ -85,10 +85,10 @@
       "derived": "models/lossless/river-duty-kit.glb.gz",
       "startup": true,
       "originalBytes": 6379532,
-      "originalSha256": "145f680ac706e32c43aa599b35353edd4db8e72f50509061802e8653e04c2de1",
-      "compressedBytes": 4687858,
-      "compressedSha256": "bf3e3f67b5b40e403c55fb7d1e52b52965c5f40fa62924bc64cdacd2e1beb180",
-      "savedBytes": 1691674,
+      "originalSha256": "d21e7a0d78a31bdc1283e1f1bc4c1e0adb72ffbcf1e825dfdf6dad9a9dac3f59",
+      "compressedBytes": 4687857,
+      "compressedSha256": "4cf6528fe3959af42bb2a5e9abafbdb9d970d51f26092db955f7b7651c166519",
+      "savedBytes": 1691675,
       "roots": [
         "adv_tripod",
         "benchmark_marker",

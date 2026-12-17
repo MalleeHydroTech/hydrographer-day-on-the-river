@@ -1,0 +1,4 @@
+src/domain/* text eol=lf
+public/assets/favicon.svg text eol=lf
+public/models/lossless/lossless-model-manifest.json text eol=lf
+public/models/asset-manifest.json -text whitespace=cr-at-eol

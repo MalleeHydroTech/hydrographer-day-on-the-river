@@ -24,7 +24,7 @@ describe('survey availability feedback', () => {
     const { html, surveyButton } = panel('benchmark-2', { surveyKitCarried: true });
     expect(surveyButton).toContain(' disabled');
     expect(surveyButton).toContain('aria-describedby="survey-availability"');
-    expect(html).toContain('<p id="survey-availability" class="small-text muted">No level run started at BMGS425010.</p>');
+    expect(html).toContain('<p id="survey-availability" class="small-text muted">No level run started at BMGS000902.</p>');
     expect(html).not.toContain('Level kit is in the vehicle.');
   });
 
